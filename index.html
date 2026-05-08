@@ -39,6 +39,7 @@ details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin
     <a href="#" data-open="p7">Ch 7 — Algorithm Design</a>
     <a href="#" data-open="p8">Ch 8 — Programming</a>
     <a href="#" data-open="p9">Ch 9 — Databases</a>
+    <a href="#" data-open="p10">Ch 10 — Boolean Logic</a>
   </nav>
   <div class="toc-title">Subchapter / 小节定位</div>
   <nav class="subnav" id="subnav"></nav>
@@ -57,6 +58,7 @@ details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin
       <div class="chapter-card" data-open="p7"><strong>Chapter 7</strong><br><small>Algorithm Design &amp; Problem-Solving</small></div>
       <div class="chapter-card" data-open="p8"><strong>Chapter 8</strong><br><small>Programming Concepts</small></div>
       <div class="chapter-card" data-open="p9"><strong>Chapter 9</strong><br><small>Databases</small></div>
+      <div class="chapter-card" data-open="p10"><strong>Chapter 10</strong><br><small>Boolean Logic</small></div>
     </div></div>
     <div class="panel"><h2>User-friendly features included / 已加入的用户友好功能</h2>
       <div class="check-grid"><div><span class="tick">✓</span>Chapter cards for entering 6 separate chapter interfaces</div><div><span class="tick">✓</span>Left sidebar changes to 1.1 / 1.2 / 1.3 style subchapter links</div><div><span class="tick">✓</span>Search current page</div><div><span class="tick">✓</span>Expected marks beside answers</div><div><span class="tick">✓</span>Chinese support and marking analysis</div><div><span class="tick">✓</span>Self-check with collapsible answers</div><div><span class="tick">✓</span>Print button for revision handouts</div></div>
@@ -1533,6 +1535,301 @@ details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin
       <details><summary>What is the difference between COUNT and SUM?</summary><p>COUNT returns the number of records. SUM returns the total of all values in a numerical field.</p></details>
       <details><summary>Why would CatNo be chosen as the primary key instead of Title?</summary><p>CatNo is a unique identifier — no two records share the same value. Title may not be unique (different books could have the same title).</p></details>
     </div>
+  </section>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CHAPTER 10 — Boolean Logic
+════════════════════════════════════════════════════════════ -->
+<section class="chapter-view" id="p10"
+  data-title="Chapter 10: Boolean Logic"
+  data-subnav='
+    <a href="#" data-scroll="p10-gates">10.1 Gates &amp; Truth Tables</a>
+    <a href="#" data-scroll="p10-circuit">10.2 Applied Questions — Draw Circuit</a>
+    <a href="#" data-scroll="p10-table">10.3 Applied Questions — Complete Truth Table</a>
+    <a href="#" data-scroll="p10-expr">10.4 Truth Table → Expression</a>
+    <a href="#" data-scroll="p10-watch">10.5 Watch-outs</a>
+  '>
+  <header class="chapter-hero">
+    <span class="badge">Programming — Boolean Logic</span>
+    <h1>Chapter 10: Boolean Logic<br><span>第 10 章：布尔逻辑</span></h1>
+    <p>Step-by-step methods for every question type: drawing circuits, completing truth tables, and deriving expressions. Includes all common mistakes.</p>
+    <p class="cn">针对三类应用题的做题方法 + 注意事项。不是死记硬背，是拿分流程。</p>
+  </header>
+
+  <!-- Quick Reference -->
+  <section class="panel" id="p10-gates">
+    <h2>10.1 Gates &amp; Truth Tables — Quick Reference / 快速参考</h2>
+    <p class="note">这一页是速查表。每次做题前确认你记得这 6 个门的输出规则。</p>
+    <table class="freq">
+      <thead><tr><th>Gate</th><th>Symbol hint</th><th>Expression</th><th>Output = 1 when…</th><th>Memory tip</th></tr></thead>
+      <tbody>
+        <tr><td><strong>NOT</strong></td><td>Triangle + bubble</td><td>X = NOT A</td><td>A = 0</td><td>Always flips: 0→1, 1→0</td></tr>
+        <tr><td><strong>AND</strong></td><td>D-shape (flat back)</td><td>X = A AND B</td><td>A = 1 <em>and</em> B = 1</td><td>All inputs must be 1</td></tr>
+        <tr><td><strong>OR</strong></td><td>Curved shield</td><td>X = A OR B</td><td>At least one input = 1</td><td>Any 1 gives 1</td></tr>
+        <tr><td><strong>NAND</strong></td><td>AND + bubble</td><td>X = NOT(A AND B)</td><td>NOT both = 1 &nbsp;→&nbsp; output = 0 <em>only</em> when A=1 AND B=1</td><td>Flip AND column</td></tr>
+        <tr><td><strong>NOR</strong></td><td>OR + bubble</td><td>X = NOT(A OR B)</td><td>Output = 1 <em>only</em> when both inputs = 0</td><td>Flip OR column</td></tr>
+        <tr><td><strong>XOR</strong></td><td>OR + extra arc</td><td>X = A XOR B</td><td>Inputs are <em>different</em> (one 0, one 1)</td><td>eXclusive — same inputs → 0</td></tr>
+      </tbody>
+    </table>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Two-input truth table — all 6 gates at once</h4><span class="marks">For reference</span></div>
+      <table class="freq" style="margin-top:8px">
+        <thead><tr><th>A</th><th>B</th><th>NOT A</th><th>AND</th><th>OR</th><th>NAND</th><th>NOR</th><th>XOR</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+          <tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+          <tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+          <tr><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+        </tbody>
+      </table>
+      <div class="analysis"><strong>记忆口诀：</strong>AND 只有全 1 才输出 1；OR 只有全 0 才输出 0；XOR 相同→0，不同→1；NAND/NOR 就是 AND/OR 取反。</div>
+    </article>
+  </section>
+
+  <!-- Applied Q type 1: Draw circuit -->
+  <section class="panel sub" id="p10-circuit">
+    <h2>10.2 Applied Questions — Type 1: Draw a Logic Circuit / 应用题一：画逻辑电路</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>从表达式画电路</div>
+      <div><span class="tick">✓</span>从情境题（英文描述）画电路</div>
+      <div><span class="tick">✓</span>每个 gate 最多 2 个输入</div>
+      <div><span class="tick">✓</span>不化简，原样画</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head">
+        <h4>Step-by-step method: Expression → Circuit / 从表达式画电路</h4>
+        <span class="marks">4–5 marks</span>
+      </div>
+      <ul>
+        <li><strong>Step 1 — 找输入变量：</strong>列出所有字母（A, B, C …），每个变量从左侧画一条水平线作为输入线。</li>
+        <li><strong>Step 2 — 先处理 NOT：</strong>凡是表达式里有 NOT A / NOT B / NOT C，先各接一个 NOT gate，产生 NOT A 等信号线。NOT gate 只有 1 个输入。</li>
+        <li><strong>Step 3 — 按括号从内到外画：</strong>先处理括号内的子表达式，每个运算接一个 gate，输出作为下一层的输入。</li>
+        <li><strong>Step 4 — 最后一个 gate 的输出 = 最终输出 X / Z：</strong>标上输出变量名。</li>
+        <li><strong>Step 5 — 检查每个 gate 最多 2 个输入：</strong>3 个变量 AND 在一起要拆成两个 AND gate。</li>
+      </ul>
+      <div class="analysis">
+        <strong>Example — X = (A OR NOT B) AND (B AND NOT C):</strong><br>
+        ① NOT gate: B → NOT B &nbsp;|&nbsp; NOT gate: C → NOT C<br>
+        ② OR gate: A, NOT B → sub1<br>
+        ③ AND gate: B, NOT C → sub2<br>
+        ④ AND gate: sub1, sub2 → X<br>
+        共 4 个 gate，每个有 2 个输入（NOT 为 1 个）。
+      </div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head">
+        <h4>Step-by-step method: Word problem → Circuit / 从情境描述画电路</h4>
+        <span class="marks">4–5 marks</span>
+      </div>
+      <ul>
+        <li><strong>Step 1 — 读题，找关键词，转化成逻辑运算：</strong></li>
+      </ul>
+      <table class="freq" style="margin-top:4px;margin-bottom:8px">
+        <thead><tr><th>题目说法</th><th>对应逻辑运算</th></tr></thead>
+        <tbody>
+          <tr><td>"A <strong>and</strong> B" / "both A and B"</td><td>A AND B</td></tr>
+          <tr><td>"A <strong>or</strong> B" / "either A or B"</td><td>A OR B</td></tr>
+          <tr><td>"<strong>not</strong> A" / "A is absent" / "A is off"</td><td>NOT A</td></tr>
+          <tr><td>"A but not B"</td><td>A AND NOT B</td></tr>
+          <tr><td>"only when" + two conditions</td><td>AND</td></tr>
+          <tr><td>"either … or …" + output = 1</td><td>OR</td></tr>
+          <tr><td>"A = 1 means sensor present" / "A = 0 means sensor absent"</td><td>直接用 A 或 NOT A</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Step 2 — 写出逻辑表达式：</strong>注意括号，先写 AND，再写 OR（先乘后加）。</li>
+        <li><strong>Step 3 — 按上面的方法从表达式画电路。</strong></li>
+      </ul>
+      <div class="analysis">
+        <strong>Example — 2025 M/J Q8(b):</strong> "The crane will only move if the operator is present AND (the ignition key is present OR the operator code is correct)."<br>
+        A=1: operator present; B=0: key present (B=1: key NOT present); C=0: code correct (C=1: code NOT correct).<br>
+        → X = A AND (NOT B OR NOT C) &nbsp; [then draw 2× NOT, 1× OR, 1× AND]
+      </div>
+    </article>
+
+    <article class="answer-card" style="border-left-color:#dc2626;background:#fef2f2">
+      <div class="answer-head"><h4>⚠ Circuit Watch-outs / 画电路注意点</h4><span class="marks">Must know</span></div>
+      <ul>
+        <li><strong>不要化简：</strong>题目原样画。"Do not simplify the expression." 哪怕你知道 (NOT A AND B) OR (A AND NOT B) = XOR，也不能直接画一个 XOR gate。</li>
+        <li><strong>每个 gate 最多 2 个输入：</strong>如果表达式有 A AND B AND C，需要两个 AND gate：先 A AND B → sub，再 sub AND C。</li>
+        <li><strong>NOT gate 只有 1 个输入：</strong>只有 1 个输入线，1 个输出线，输出端加小圆圈。</li>
+        <li><strong>线不能交叉悬空：</strong>所有输入线必须连到某个 gate，输出线必须接到下一个 gate 或最终输出。</li>
+        <li><strong>同一条输入线可以被多个 gate 用：</strong>例如 B 可以同时接 OR gate 和 AND gate，只需分叉。</li>
+        <li><strong>标清楚输出变量名：</strong>最右端写 X 或题目要求的变量名。</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- Applied Q type 2: Complete truth table -->
+  <section class="panel sub" id="p10-table">
+    <h2>10.3 Applied Questions — Type 2: Complete a Truth Table / 应用题二：填真值表</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>从表达式填真值表</div>
+      <div><span class="tick">✓</span>从电路填真值表</div>
+      <div><span class="tick">✓</span>Working space 列的作用</div>
+      <div><span class="tick">✓</span>3 输入 8 行标准顺序</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head">
+        <h4>Step-by-step method: Fill in a truth table / 填真值表方法</h4>
+        <span class="marks">4–8 marks</span>
+      </div>
+      <ul>
+        <li><strong>Step 1 — 确认输入变量个数 → 确定行数：</strong><br>
+          2 inputs → 4 rows (00, 01, 10, 11)&nbsp;&nbsp;|&nbsp;&nbsp;3 inputs → 8 rows (000 … 111)</li>
+        <li><strong>Step 2 — 按标准顺序写输入（从不背）：</strong><br>
+          最右边的列每行交替 0/1；往左每列翻转频率减半。</li>
+      </ul>
+      <table class="freq" style="margin:6px 0 10px">
+        <thead><tr><th>A</th><th>B</th><th>C</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0</td><td>0</td></tr>
+          <tr><td>0</td><td>0</td><td>1</td></tr>
+          <tr><td>0</td><td>1</td><td>0</td></tr>
+          <tr><td>0</td><td>1</td><td>1</td></tr>
+          <tr><td>1</td><td>0</td><td>0</td></tr>
+          <tr><td>1</td><td>0</td><td>1</td></tr>
+          <tr><td>1</td><td>1</td><td>0</td></tr>
+          <tr><td>1</td><td>1</td><td>1</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><strong>Step 3 — 加 Working space 列（强烈建议）：</strong><br>
+          对复杂表达式，每个括号/子表达式单独一列，逐步算出。<br>
+          例如 X = (A OR NOT B) AND (B AND NOT C) → 加列：NOT B、NOT C、A OR NOT B、B AND NOT C，最后算 X。<br>
+          Cambridge mark scheme 通常对 working space 列也给分。</li>
+        <li><strong>Step 4 — 从最内层括号开始，逐列填写。</strong></li>
+        <li><strong>Step 5 — 最后填最终输出列 X / Z。</strong></li>
+      </ul>
+      <div class="analysis">
+        <strong>Partial credit rule:</strong> Cambridge 通常给 "X correct rows" 对应的 mark。例如 8 行的题：8/8 = 4分，6-7行正确 = 3分，4-5行 = 2分，2-3行 = 1分。所以就算有错也要填满所有行。
+      </div>
+    </article>
+
+    <article class="answer-card" style="border-left-color:#dc2626;background:#fef2f2">
+      <div class="answer-head"><h4>⚠ Truth Table Watch-outs / 填真值表注意点</h4><span class="marks">Must know</span></div>
+      <ul>
+        <li><strong>行不能少：</strong>3 输入一定是 8 行。少一行直接少分。</li>
+        <li><strong>输入顺序必须是标准二进制递增：</strong>不能乱序，考官按固定行顺序批改。</li>
+        <li><strong>NOT 优先级最高：</strong>先算所有 NOT，再算 AND，再算 OR。括号改变优先级。</li>
+        <li><strong>XOR 和 OR 的区别：</strong>XOR(1,1) = 0；OR(1,1) = 1。最容易搞混的一行。</li>
+        <li><strong>NAND/NOR = AND/OR 再取反：</strong>先算 AND/OR 那一列，全部翻转就得到 NAND/NOR。</li>
+        <li><strong>如果从电路读：</strong>沿电路图从左（输入）到右（输出）逐 gate 计算，每个 gate 的输出单独列一列。</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- Applied Q type 3: Truth table → Expression -->
+  <section class="panel sub" id="p10-expr">
+    <h2>10.4 Applied Questions — Type 3: Truth Table → Logic Expression / 应用题三：真值表推导逻辑表达式</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Sum of Products (SOP) 方法</div>
+      <div><span class="tick">✓</span>2 输入示例</div>
+      <div><span class="tick">✓</span>3 输入示例</div>
+      <div><span class="tick">✓</span>不需要化简</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head">
+        <h4>Method: Sum of Products (SOP) — 积之和法 / 唯一标准方法</h4>
+        <span class="marks">3–5 marks</span>
+      </div>
+      <ul>
+        <li><strong>Step 1 — 找出所有输出 = 1 的行。</strong></li>
+        <li><strong>Step 2 — 对每一个输出 = 1 的行，写一个乘积项（Product term）：</strong><br>
+          &nbsp;&nbsp;&nbsp;该行中输入值为 <strong>1</strong> → 直接写该变量名（e.g. A）<br>
+          &nbsp;&nbsp;&nbsp;该行中输入值为 <strong>0</strong> → 写 NOT + 变量名（e.g. NOT A）<br>
+          &nbsp;&nbsp;&nbsp;把这一行的所有变量用 AND 连起来。</li>
+        <li><strong>Step 3 — 把所有乘积项用 OR 连起来 → 最终表达式。</strong></li>
+        <li><strong>Step 4 — 不需要化简。</strong>直接写 SOP 结果即可得满分。</li>
+      </ul>
+      <div class="analysis">
+        <strong>Worked Example 1 — 2 inputs (A, B), output X:</strong>
+        <table class="freq" style="margin:6px 0">
+          <thead><tr><th>A</th><th>B</th><th>X</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>0</td><td>0</td></tr>
+            <tr style="background:#dcfce7"><td>0</td><td>1</td><td><strong>1</strong></td></tr>
+            <tr style="background:#dcfce7"><td>1</td><td>0</td><td><strong>1</strong></td></tr>
+            <tr><td>1</td><td>1</td><td>0</td></tr>
+          </tbody>
+        </table>
+        Row 2 (A=0, B=1): A=0 → NOT A;&nbsp; B=1 → B &nbsp;→ Product term: <strong>NOT A AND B</strong><br>
+        Row 3 (A=1, B=0): A=1 → A;&nbsp; B=0 → NOT B &nbsp;→ Product term: <strong>A AND NOT B</strong><br>
+        Final: <strong>X = (NOT A AND B) OR (A AND NOT B)</strong><br>
+        <em>Note: this is the definition of XOR — but we write the full SOP, not "A XOR B".</em>
+      </div>
+      <div class="analysis" style="margin-top:8px">
+        <strong>Worked Example 2 — 3 inputs (A, B, C), output Z:</strong>
+        <table class="freq" style="margin:6px 0">
+          <thead><tr><th>A</th><th>B</th><th>C</th><th>Z</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr style="background:#dcfce7"><td>0</td><td>0</td><td>1</td><td><strong>1</strong></td></tr>
+            <tr style="background:#dcfce7"><td>0</td><td>1</td><td>0</td><td><strong>1</strong></td></tr>
+            <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+            <tr><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+            <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+            <tr style="background:#dcfce7"><td>1</td><td>1</td><td>0</td><td><strong>1</strong></td></tr>
+            <tr><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+          </tbody>
+        </table>
+        Row 2 (A=0,B=0,C=1): <strong>NOT A AND NOT B AND C</strong><br>
+        Row 3 (A=0,B=1,C=0): <strong>NOT A AND B AND NOT C</strong><br>
+        Row 7 (A=1,B=1,C=0): <strong>A AND B AND NOT C</strong><br>
+        Final: <strong>Z = (NOT A AND NOT B AND C) OR (NOT A AND B AND NOT C) OR (A AND B AND NOT C)</strong>
+      </div>
+    </article>
+
+    <article class="answer-card" style="border-left-color:#dc2626;background:#fef2f2">
+      <div class="answer-head"><h4>⚠ Expression Watch-outs / 表达式推导注意点</h4><span class="marks">Must know</span></div>
+      <ul>
+        <li><strong>只看输出 = 1 的行：</strong>输出 = 0 的行完全忽略。</li>
+        <li><strong>变量值为 0 → 必须加 NOT：</strong>忘记 NOT 是最常见的错误，直接扣分。</li>
+        <li><strong>乘积项之间用 OR：</strong>不是 AND！多个 term 之间 OR 连接。</li>
+        <li><strong>不要化简：</strong>即使你知道可以简化，题目通常不要求，写 SOP 即可。</li>
+        <li><strong>括号要写：</strong>每个乘积项用括号括起来，格式更清晰，不容易被误判。</li>
+        <li><strong>输出全是 0？</strong>理论上不会出现，说明你 truth table 填错了，先回去检查。</li>
+        <li><strong>输出全是 1？</strong>expression = 1（trivially true），也极少出现。</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- Watch-outs summary -->
+  <section class="panel sub" id="p10-watch">
+    <h2>10.5 All Watch-outs Summary / 全部注意点汇总</h2>
+    <table class="freq">
+      <thead><tr><th>Mistake</th><th>Correct approach</th></tr></thead>
+      <tbody>
+        <tr><td>XOR(1,1) = 1 ❌</td><td>XOR(1,1) = <strong>0</strong>. XOR outputs 1 only when inputs are <em>different</em>.</td></tr>
+        <tr><td>Simplifying the circuit ❌</td><td>"Do not simplify." Draw exactly what the expression says.</td></tr>
+        <tr><td>3-input gate ❌</td><td>Max 2 inputs per gate. A AND B AND C needs two AND gates.</td></tr>
+        <tr><td>NOT gate with 2 inputs ❌</td><td>NOT gate has exactly 1 input only.</td></tr>
+        <tr><td>Missing rows in truth table ❌</td><td>3 inputs → 8 rows always. Count before you start.</td></tr>
+        <tr><td>Wrong row order ❌</td><td>Always 000, 001, 010, 011, 100, 101, 110, 111 — binary counting order.</td></tr>
+        <tr><td>Forgetting NOT in SOP (e.g. writing A instead of NOT A for a 0-input) ❌</td><td>Input value 0 → always write NOT variable. Input value 1 → write variable directly.</td></tr>
+        <tr><td>Connecting SOP terms with AND ❌</td><td>Product terms are connected with <strong>OR</strong>: (term1) OR (term2) OR …</td></tr>
+        <tr><td>NAND/NOR same as AND/OR ❌</td><td>NAND/NOR = AND/OR with output inverted. Check: NAND(1,1) = 0; NOR(0,0) = 1.</td></tr>
+        <tr><td>Using English in pseudocode (e.g. "A is greater than B") ❌</td><td>Use symbols: A > B. English descriptions score 0 in algorithm questions.</td></tr>
+      </tbody>
+    </table>
+
+    <section class="panel" id="p10-selfcheck" style="border:none;padding:0;margin-top:16px;box-shadow:none">
+      <h2>Self-check / 自检题</h2>
+      <div class="selfcheck">
+        <details><summary>What is XOR(1, 1)?</summary><p>0. XOR outputs 1 only when inputs are different (one 0, one 1).</p></details>
+        <details><summary>How many rows does a 3-input truth table have?</summary><p>8 rows (2³ = 8). Order: 000, 001, 010, 011, 100, 101, 110, 111.</p></details>
+        <details><summary>You have a truth table where output = 1 on rows: A=0,B=1,C=0 and A=1,B=1,C=1. Write the SOP expression.</summary><p>Row (A=0,B=1,C=0) → NOT A AND B AND NOT C<br>Row (A=1,B=1,C=1) → A AND B AND C<br>Expression: Z = (NOT A AND B AND NOT C) OR (A AND B AND C)</p></details>
+        <details><summary>The word problem says "X = 1 when sensor A is on AND (sensor B is off OR the override code is correct)." Write the expression. (A=1: on; B=1: off; C=0: correct)</summary><p>A=1 means on → use A directly.<br>B=1 means off → use B directly.<br>C=0 means correct → use NOT C.<br>X = A AND (B OR NOT C)</p></details>
+        <details><summary>Why can't you draw a 3-input AND gate?</summary><p>Cambridge rules: each logic gate must have a maximum of two inputs. Use two AND gates: (A AND B) AND C.</p></details>
+      </div>
+    </section>
   </section>
 </section>
 
