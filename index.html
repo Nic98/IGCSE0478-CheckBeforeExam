@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGCSE CS 0478 | Checklist</title><style>
+:root{--bg:#f6f7fb;--paper:#fff;--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--dark:#111827;--blue:#2563eb;--blue-soft:#eff6ff;--green:#059669;--green-soft:#ecfdf5;--amber:#d97706;--amber-soft:#fffbeb;--red:#dc2626;--red-soft:#fef2f2;--purple:#7c3aed;--purple-soft:#f5f3ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.app{display:grid;grid-template-columns:320px 1fr;min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;overflow:auto;background:var(--dark);color:white;padding:24px 18px}.brand{font-size:18px;font-weight:700}.subbrand{color:#cbd5e1;font-size:13px;margin:8px 0 18px}
+.search{width:100%;border:1px solid #374151;background:#1f2937;color:#fff;border-radius:10px;padding:10px 12px;outline:none}.toc-title{font-size:12px;color:#9ca3af;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 8px}.nav a,.subnav a{display:block;color:#e5e7eb;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px;margin-bottom:3px}.nav a:hover,.subnav a:hover{background:#374151}.subnav{border-top:1px solid #374151;margin-top:12px;padding-top:12px}
+.main{max-width:1220px;width:100%;padding:32px;margin:0 auto}.home,.chapter-view{display:none}.home.active,.chapter-view.active{display:block}
+.hero,.chapter-hero,.panel{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;margin-bottom:24px;box-shadow:0 8px 24px rgba(15,23,42,.045)}.hero,.chapter-hero{background:linear-gradient(135deg,#fff 0%,#eff6ff 100%)}
+h1{margin:0 0 12px;font-size:36px;line-height:1.1;letter-spacing:-.03em}h1 span{font-size:28px;color:#4b5563}h2{font-size:28px;margin:16px 0 14px;border-bottom:2px solid var(--line);padding-bottom:8px}h3{font-size:22px;margin:26px 0 10px}h4{font-size:17px;margin:0}.lead{font-size:17px;color:#374151}.cn,.note{color:#4b5563;font-size:14px}
+.badge{display:inline-block;font-size:12px;font-weight:700;color:#1d4ed8;background:var(--blue-soft);border:1px solid #bfdbfe;padding:5px 10px;border-radius:999px;margin-bottom:12px}
+.home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.chapter-card{border:1px solid var(--line);border-radius:18px;padding:18px;background:white;cursor:pointer}.chapter-card:hover{background:#eff6ff;border-color:#93c5fd}.chapter-card small{color:var(--muted)}
+.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.check-grid div{border:1px solid var(--line);border-radius:12px;padding:10px;background:#fff}.tick{display:inline-block;margin-right:8px;color:#059669;font-weight:700}
+.answer-card,.diagram-task{border:1px solid #ddd6fe;background:var(--purple-soft);border-left:6px solid var(--purple);border-radius:16px;padding:14px 16px;margin:14px 0}.answer-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.marks{font-size:12px;font-weight:700;background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe;border-radius:999px;padding:3px 8px}.analysis{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:12px;padding:10px 12px;margin-top:10px}.answer-card li{margin:6px 0}u{text-underline-offset:3px}
+.freq{width:100%;border-collapse:collapse;margin:14px 0;background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}.freq th,.freq td{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.freq th{background:#f3f4f6}.freq-tag{font-size:12px;font-weight:700;border-radius:999px;padding:3px 8px}.high{background:#fee2e2;color:#991b1b}.medium{background:#fef3c7;color:#92400e}.low{background:#e0f2fe;color:#075985}
+
+details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;background:#fff}summary{cursor:pointer;font-weight:700}code{font-family:"Courier New",monospace;background:#f3f4f6;padding:2px 5px;border-radius:6px}.topbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.btn{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 12px;cursor:pointer}.btn:hover{background:#eff6ff}
+@media(max-width:950px){.app{display:block}.sidebar{position:relative;height:auto}.main{padding:16px}.home-grid,.check-grid{grid-template-columns:1fr}h1{font-size:30px}h1 span{font-size:22px}}
+</style></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand">IGCSE CS 0478</div>
+  <div class="subbrand">Theory &amp; Programming<br>理论 + 编程复习</div>
+  <input class="search" id="searchInput" placeholder="Search current page / 搜索当前页面">
+  <div class="toc-title">Main</div>
+  <nav class="nav">
+    <a href="#" data-open="home">Home / 主页</a>
+    <a href="#" data-open="c1">Chapter 1</a>
+    <a href="#" data-open="c2">Chapter 2</a>
+    <a href="#" data-open="c3">Chapter 3</a>
+    <a href="#" data-open="c4">Chapter 4</a>
+    <a href="#" data-open="c5">Chapter 5</a>
+    <a href="#" data-open="c6">Chapter 6</a>
+  </nav>
+  <div class="toc-title">Programming / 编程考点</div>
+  <nav class="nav">
+    <a href="#" data-open="p7">Ch 7 — Algorithm Design</a>
+    <a href="#" data-open="p8">Ch 8 — Programming</a>
+    <a href="#" data-open="p9">Ch 9 — Databases</a>
+  </nav>
+  <div class="toc-title">Subchapter / 小节定位</div>
+  <nav class="subnav" id="subnav"></nav>
+</aside>
+<main class="main">
+  <section class="home active searchable" id="home">
+    <div class="hero">
+      <span class="badge">Theory Checklist Website</span>
+      <h1>IGCSE Computer Science 0478<br><span>Theory Checklist / 理论复习</span></h1>
+      <p class="lead">Choose a chapter to enter its individual interface. A future Programming Checklist section can be added using the same structure.</p>
+      <p class="cn">每个 Chapter 都是单独界面，左侧栏会显示 1.1 / 1.2 / 1.3 等小节定位。后续 Programming Checklist 可以用同样结构扩展。</p>
+      <div class="topbar"><button class="btn" onclick="location.hash='home'">Back Home / 回主页</button></div>
+    </div>
+    <div class="panel"><h2>Theory Checklist Chapters</h2><div class="home-grid"><div class="chapter-card" data-open="c1"><strong>Chapter 1</strong><br><small>Data Representation</small></div><div class="chapter-card" data-open="c2"><strong>Chapter 2</strong><br><small>Data Transmission, Error Detection and Encryption</small></div><div class="chapter-card" data-open="c3"><strong>Chapter 3</strong><br><small>Hardware</small></div><div class="chapter-card" data-open="c4"><strong>Chapter 4</strong><br><small>Software</small></div><div class="chapter-card" data-open="c5"><strong>Chapter 5</strong><br><small>Internet, Digital Currency and Cyber Security</small></div><div class="chapter-card" data-open="c6"><strong>Chapter 6</strong><br><small>Automated Systems, Robotics and AI</small></div></div></div>
+    <div class="panel"><h2>Programming Definitions Chapters / 编程定义章节</h2><div class="home-grid">
+      <div class="chapter-card" data-open="p7"><strong>Chapter 7</strong><br><small>Algorithm Design &amp; Problem-Solving</small></div>
+      <div class="chapter-card" data-open="p8"><strong>Chapter 8</strong><br><small>Programming Concepts</small></div>
+      <div class="chapter-card" data-open="p9"><strong>Chapter 9</strong><br><small>Databases</small></div>
+    </div></div>
+    <div class="panel"><h2>User-friendly features included / 已加入的用户友好功能</h2>
+      <div class="check-grid"><div><span class="tick">✓</span>Chapter cards for entering 6 separate chapter interfaces</div><div><span class="tick">✓</span>Left sidebar changes to 1.1 / 1.2 / 1.3 style subchapter links</div><div><span class="tick">✓</span>Search current page</div><div><span class="tick">✓</span>Expected marks beside answers</div><div><span class="tick">✓</span>Chinese support and marking analysis</div><div><span class="tick">✓</span>Self-check with collapsible answers</div><div><span class="tick">✓</span>Print button for revision handouts</div></div>
+    </div>
+  </section>
+  
+    <section class="chapter-view" id="c1" data-title="Chapter 1: Data Representation" data-subnav='<a href="#c1-1.1" data-scroll="c1-1.1">1.1 Number Systems</a><a href="#c1-1.2" data-scroll="c1-1.2">1.2 Text, Sound and Images</a><a href="#c1-1.3" data-scroll="c1-1.3">1.3 Data Storage and File Compression</a>'>
+      <header class="chapter-hero">
+        <span class="badge">Theory Checklist</span>
+        <h1>Chapter 1: Data Representation<br><span>第 1 章：数据表示</span></h1>
+        <p>Represent data in binary; explain number systems; describe text/image/sound storage; calculate file size; compare compression methods.</p>
+      </header>
+      <section class="panel" id="c1-map">
+        <h2>Chapter Exam Map / 本章考试地图</h2>
+        <p>Represent data in binary; explain number systems; describe text/image/sound storage; calculate file size; compare compression methods.</p>
+      </section>
+      <section class="panel" id="c1-checklist">
+        <h2>Syllabus Checklist / 考点清单</h2>
+        <div class="check-grid"><div><span class="tick">✓</span>1.1 Number Systems</div><div><span class="tick">✓</span>1.2 Text, Sound and Images</div><div><span class="tick">✓</span>1.3 Data Storage and File Compression</div></div>
+      </section>
+      <section class="panel" id="c1-frequency">
+        <h2>Frequency Analysis / 考点频率分析</h2>
+        <p class="note">Teaching-use frequency bands, based on syllabus emphasis, PDF checklist density and common marking-point style. 这是教学用频率，不是精确统计百分比。</p>
+        <table class="freq"><thead><tr><th>Topic</th><th>Frequency</th><th>Why it matters</th></tr></thead><tbody><tr><td>Hexadecimal and binary representation</td><td><span class="freq-tag high">High</span></td><td>Core conversion/explanation content.</td></tr><tr><td>Image/sound file size</td><td><span class="freq-tag high">High</span></td><td>Formula questions with clear marks.</td></tr><tr><td>Compression and RLE</td><td><span class="freq-tag high">High</span></td><td>Common compare/process questions.</td></tr></tbody></table>
+      </section>
+      
+<section class="panel sub" id="c1-1.1"><h2>1.1 Number Systems / 数制</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Why computers use binary</div><div><span class="tick">✓</span>Binary definition</div><div><span class="tick">✓</span>Hexadecimal benefits and uses</div><div><span class="tick">✓</span>MAC address and IP address</div><div><span class="tick">✓</span>IPv4 and IPv6</div><div><span class="tick">✓</span>Register, overflow, logical shift, two’s complement</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Why computers use binary.</h4><span class="marks">Expected marks: 2–3</span></div>
+      <ul><li>Computers consist of <strong><u>transistors / logic circuits / logic gates</u></strong>.</li><li>These can only store or process data in <strong><u>two states</u></strong>.</li><li>The two states are represented as <strong><u>high-low / on-off / 1 and 0</u></strong>.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>关键词：circuits + two states + 1/0。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Hexadecimal benefits and uses.</h4><span class="marks">Expected marks: 2–4</span></div>
+      <ul><li>Hexadecimal is a <strong><u>shorter representation</u></strong> of binary.</li><li>It is easier for humans / programmers to <strong><u>read and understand</u></strong>.</li><li>It is easier to <strong><u>convert</u></strong> between hexadecimal and binary.</li><li>Uses include <strong><u>HTML colour codes</u></strong>, error codes, memory dumps, MAC addresses and IPv4/IPv6 addresses.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>benefits 与 uses 要分开；不要写 computer uses hex instead of binary。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>MAC address and IP address.</h4><span class="marks">Expected marks: 3–6</span></div>
+      <ul><li>A MAC address uses <strong><u>hexadecimal values</u></strong> and normally has <strong><u>48 bits</u></strong>.</li><li>It contains a <strong><u>manufacturer code</u></strong> and a <strong><u>serial number</u></strong>.</li><li>An IP address identifies the <strong><u>network location</u></strong>.</li><li>IPv4 is <strong><u>32 bits</u></strong>; IPv6 is <strong><u>128 bits</u></strong>.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>MAC = device/interface；IP = network location。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Overflow, logical shift and two’s complement.</h4><span class="marks">Expected marks: 3–6</span></div>
+      <ul><li>A register has a <strong><u>maximum length</u></strong>.</li><li>Overflow occurs when the result is <strong><u>outside this limit</u></strong>.</li><li>Each shift left is equivalent to <strong><u>multiplying by 2</u></strong>.</li><li>Each shift right is equivalent to <strong><u>dividing by 2</u></strong>.</li><li>In two’s complement, the <strong><u>MSB is negative</u></strong>; in 8-bit, MSB is <strong><u>-128</u></strong>.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>left ×2, right ÷2；two’s complement 记 MSB negative。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c1-1.2"><h2>1.2 Text, Sound and Images / 文本、声音和图像</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Character set</div><div><span class="tick">✓</span>ASCII / Extended ASCII / Unicode</div><div><span class="tick">✓</span>Text storage</div><div><span class="tick">✓</span>Pixel / resolution / colour depth / metadata</div><div><span class="tick">✓</span>Sound sampling, sample rate, sample resolution</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Character sets and text storage.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>A character set contains all <strong><u>characters and symbols</u></strong> represented by a computer.</li><li>Each character is assigned a <strong><u>unique value</u></strong>.</li><li>ASCII uses <strong><u>7-bit codes</u></strong>; Extended ASCII uses <strong><u>8-bit codes</u></strong>.</li><li>Unicode uses <strong><u>16-bit or 32-bit codes</u></strong> and represents more languages / emojis.</li><li>Text is stored by converting characters to <strong><u>binary</u></strong> according to the character set.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>ASCII 7-bit；Extended ASCII 8-bit；Unicode more characters but more storage。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Image representation.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>An image is made of <strong><u>pixels</u></strong>.</li><li>A pixel is the <strong><u>smallest unit</u></strong> of a digital image.</li><li>Image resolution is the <strong><u>number of pixels</u></strong>.</li><li>Colour depth is the number of <strong><u>bits used to represent each colour</u></strong>.</li><li>The colour code of each pixel is stored <strong><u>in sequence</u></strong>.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>resolution = pixels；colour depth = bits per pixel。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Sound sampling.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Sound is recorded using a <strong><u>microphone</u></strong>.</li><li>The sound wave is <strong><u>sampled</u></strong>.</li><li>The <strong><u>height / amplitude</u></strong> is measured.</li><li>Each amplitude has a unique <strong><u>binary value</u></strong>.</li><li>Sample rate is the number of samples per second.</li><li>Sample resolution is the number of bits used for each sample.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>sound sampling 顺序：microphone → sample → amplitude → binary。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c1-1.3"><h2>1.3 Data Storage and File Compression / 数据存储与压缩</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Bit / nibble / byte</div><div><span class="tick">✓</span>Image file size formula</div><div><span class="tick">✓</span>Sound file size formula</div><div><span class="tick">✓</span>Compression benefits</div><div><span class="tick">✓</span>Lossy / lossless</div><div><span class="tick">✓</span>Lossy methods for image/sound</div><div><span class="tick">✓</span>RLE</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Storage units and file size formulas.</h4><span class="marks">Expected marks: 2–4</span></div>
+      <ul><li>A bit is the smallest unit of data.</li><li>1 nibble = <strong><u>4 bits</u></strong>; 1 byte = <strong><u>8 bits</u></strong>.</li><li><code>image_file_size = height × width × colour_depth</code></li><li><code>sound_file_size = sample_rate × sample_resolution × time × number_of_channels</code></li><li>Mono = 1 channel; stereo = 2 channels.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>公式通常先得到 bits；题目要求 bytes 时再除以 8。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Compression.</h4><span class="marks">Expected marks: 3–6</span></div>
+      <ul><li>Compression reduces the <strong><u>file size</u></strong>.</li><li>It requires less storage space, less bandwidth and shorter transmission time.</li><li>Lossy compression is <strong><u>irreversible</u></strong> and removes bits permanently.</li><li>Lossless compression is <strong><u>reversible</u></strong> and allows the original file to be restored.</li><li>Program code/text should use lossless; image/music/video may use lossy.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>lossy = irreversible；lossless = reversible。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Lossy compression methods and RLE.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>For images, reduce <strong><u>image resolution</u></strong> or <strong><u>colour depth</u></strong>.</li><li>For sound, reduce <strong><u>sample rate</u></strong> or <strong><u>sample resolution</u></strong>.</li><li>RLE reduces <strong><u>adjacent, identical</u></strong> characters / pixels / bytes.</li><li>RLE stores two values: the <strong><u>number</u></strong> and the <strong><u>value/code</u></strong>.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>RLE 必须是 consecutive / adjacent repetition。</div>
+    </article>
+    
+</section>
+
+      <section class="panel" id="c1-selfcheck">
+        <h2>Self-check / 自检题</h2>
+        <div class="selfcheck"><details><summary>What are two reasons for using hexadecimal?</summary><p>Shorter than binary; easier to read; easier to convert; less screen space.</p></details><details><summary>State the sound file size formula.</summary><p>sample rate × sample resolution × time × number of channels.</p></details><details><summary>State two lossy compression methods for sound.</summary><p>Reduce sample rate; reduce sample resolution / bit depth.</p></details></div>
+      </section>
+    </section>
+    
+    <section class="chapter-view" id="c2" data-title="Chapter 2: Data Transmission, Error Detection and Encryption" data-subnav='<a href="#c2-2.1" data-scroll="c2-2.1">2.1 Data Transmission</a><a href="#c2-2.2" data-scroll="c2-2.2">2.2 Error Detection</a><a href="#c2-2.3" data-scroll="c2-2.3">2.3 Encryption</a>'>
+      <header class="chapter-hero">
+        <span class="badge">Theory Checklist</span>
+        <h1>Chapter 2: Data Transmission, Error Detection and Encryption<br><span>第 2 章：数据传输、错误检测与加密</span></h1>
+        <p>Describe packet switching, data transmission methods, error detection methods and encryption.</p>
+      </header>
+      <section class="panel" id="c2-map">
+        <h2>Chapter Exam Map / 本章考试地图</h2>
+        <p>Describe packet switching, data transmission methods, error detection methods and encryption.</p>
+      </section>
+      <section class="panel" id="c2-checklist">
+        <h2>Syllabus Checklist / 考点清单</h2>
+        <div class="check-grid"><div><span class="tick">✓</span>2.1 Data packets and transmission methods</div><div><span class="tick">✓</span>2.2 Error detection</div><div><span class="tick">✓</span>2.3 Encryption</div></div>
+      </section>
+      <section class="panel" id="c2-frequency">
+        <h2>Frequency Analysis / 考点频率分析</h2>
+        <p class="note">Teaching-use frequency bands, based on syllabus emphasis, PDF checklist density and common marking-point style. 这是教学用频率，不是精确统计百分比。</p>
+        <table class="freq"><thead><tr><th>Topic</th><th>Frequency</th><th>Why it matters</th></tr></thead><tbody><tr><td>Packet switching</td><td><span class="freq-tag high">High</span></td><td>Process questions are common.</td></tr><tr><td>Parity/checksum/ARQ</td><td><span class="freq-tag high">High</span></td><td>Core process-based marking points.</td></tr><tr><td>Serial vs parallel</td><td><span class="freq-tag high">High</span></td><td>Common comparison/justification question.</td></tr><tr><td>Encryption</td><td><span class="freq-tag medium">Medium</span></td><td>Often tested as compare/explain.</td></tr></tbody></table>
+      </section>
+      
+<section class="panel sub" id="c2-2.1"><h2>2.1 Types and Methods of Data Transmission</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Data packets and packet structure</div><div><span class="tick">✓</span>Packet switching</div><div><span class="tick">✓</span>Routers, bouncing and hop number</div><div><span class="tick">✓</span>Simplex / half-duplex / full-duplex</div><div><span class="tick">✓</span>Serial vs parallel</div><div><span class="tick">✓</span>USB</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Data packet and packet switching.</h4><span class="marks">Expected marks: 5–8</span></div>
+      <ul><li>Data is broken into <strong><u>packets</u></strong>.</li><li>A header includes sender IP, receiver IP, sequence number and packet size.</li><li>Payload contains the <strong><u>actual data</u></strong>.</li><li>Trailer contains an end flag and error checking method.</li><li>Routers choose the shortest/fastest available route.</li><li>Missing/corrupted packets are requested again.</li><li>Packets are reordered when the last packet arrives.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>packet switching 过程按：split → header/trailer → send via router → check → resend → reorder。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Transmission types.</h4><span class="marks">Expected marks: 3–6</span></div>
+      <ul><li>Simplex: one direction only.</li><li>Half-duplex: two directions but only one direction at a time.</li><li>Full-duplex: two directions simultaneously.</li><li>Serial sends one bit at a time over a single channel and is reliable over long distances.</li><li>Parallel sends multiple bits at a time over multiple channels but can suffer crosstalk and skewing.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>serial 长距离更可靠；parallel 短距离更快但可能 skew/crosstalk。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c2-2.2"><h2>2.2 Methods of Error Detection</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Error causes/effects</div><div><span class="tick">✓</span>Parity bit/byte/block</div><div><span class="tick">✓</span>Checksum</div><div><span class="tick">✓</span>Echo check</div><div><span class="tick">✓</span>Check digit</div><div><span class="tick">✓</span>ARQ</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Parity check and parity block.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Parity uses even or odd parity.</li><li>A parity bit is added to make the number of 1s correct.</li><li>A parity byte is an extra byte sent at the end of a parity block.</li><li>Parity blocks total 1-bits horizontally and vertically.</li><li>Drawbacks: cannot detect even numbers of errors or some transpositions.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>parity = count 1s；parity block 可定位 row/column。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Checksum, echo check, check digit and ARQ.</h4><span class="marks">Expected marks: 5–8</span></div>
+      <ul><li>Checksum is calculated using an agreed algorithm and compared after transmission.</li><li>Echo check sends a copy back to the sender for comparison.</li><li>A check digit is calculated from the other digits and detects incorrect digits, transposition, omitted/extra digits and phonetic errors.</li><li>ARQ uses <strong><u>acknowledgement</u></strong> and <strong><u>timeout</u></strong> to request resending.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>process answers use calculate/send/recalculate/compare/resend。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c2-2.3"><h2>2.3 Encryption</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Purpose of encryption</div><div><span class="tick">✓</span>Symmetric encryption</div><div><span class="tick">✓</span>Asymmetric encryption</div><div><span class="tick">✓</span>Public/private keys</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Symmetric and asymmetric encryption.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Encryption changes plaintext into ciphertext.</li><li>Symmetric encryption uses the same key for encryption and decryption.</li><li>The key must be shared securely.</li><li>Asymmetric encryption uses public and private keys.</li><li>The public key can be shared; the private key must be kept secret.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>symmetric = same key；asymmetric = public/private pair。</div>
+    </article>
+    
+</section>
+
+      <section class="panel" id="c2-selfcheck">
+        <h2>Self-check / 自检题</h2>
+        <div class="selfcheck"><details><summary>Name three parts of a packet.</summary><p>Header, payload, trailer.</p></details><details><summary>What does ARQ use?</summary><p>Acknowledgement and timeout.</p></details><details><summary>State one drawback of parallel transmission.</summary><p>Crosstalk/interference or skewing.</p></details></div>
+      </section>
+    </section>
+    
+    <section class="chapter-view" id="c3" data-title="Chapter 3: Hardware" data-subnav='<a href="#c3-3.1" data-scroll="c3-3.1">3.1 Computer Architecture</a><a href="#c3-3.2" data-scroll="c3-3.2">3.2 Input/Output and Control</a><a href="#c3-3.3" data-scroll="c3-3.3">3.3 Data Storage</a><a href="#c3-3.4" data-scroll="c3-3.4">3.4 Network Hardware</a>'>
+      <header class="chapter-hero">
+        <span class="badge">Theory Checklist</span>
+        <h1>Chapter 3: Hardware<br><span>第 3 章：硬件</span></h1>
+        <p>Describe CPU architecture, sensors/control systems, storage and network hardware.</p>
+      </header>
+      <section class="panel" id="c3-map">
+        <h2>Chapter Exam Map / 本章考试地图</h2>
+        <p>Describe CPU architecture, sensors/control systems, storage and network hardware.</p>
+      </section>
+      <section class="panel" id="c3-checklist">
+        <h2>Syllabus Checklist / 考点清单</h2>
+        <div class="check-grid"><div><span class="tick">✓</span>3.1 Computer Architecture</div><div><span class="tick">✓</span>3.2 Input/Output and Control</div><div><span class="tick">✓</span>3.3 Data Storage</div><div><span class="tick">✓</span>3.4 Network Hardware</div></div>
+      </section>
+      <section class="panel" id="c3-frequency">
+        <h2>Frequency Analysis / 考点频率分析</h2>
+        <p class="note">Teaching-use frequency bands, based on syllabus emphasis, PDF checklist density and common marking-point style. 这是教学用频率，不是精确统计百分比。</p>
+        <table class="freq"><thead><tr><th>Topic</th><th>Frequency</th><th>Why it matters</th></tr></thead><tbody><tr><td>FDE cycle</td><td><span class="freq-tag high">High</span></td><td>Common process topic.</td></tr><tr><td>Control systems</td><td><span class="freq-tag high">High</span></td><td>Scenario questions.</td></tr><tr><td>Virtual memory/cloud storage</td><td><span class="freq-tag medium">Medium</span></td><td>Definitions, benefits/drawbacks tasks.</td></tr></tbody></table>
+      </section>
+      
+<section class="panel sub" id="c3-3.1"><h2>3.1 Computer Architecture</h2>
+<div class="check-grid"><div><span class="tick">✓</span>FDE cycle</div><div><span class="tick">✓</span>Registers</div><div><span class="tick">✓</span>Buses</div><div><span class="tick">✓</span>CPU performance</div><div><span class="tick">✓</span>Instruction set</div><div><span class="tick">✓</span>Embedded systems</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Fetch-decode-execute cycle.</h4><span class="marks">Expected marks: 5–9</span></div>
+      <ul><li>PC stores the address of the next instruction.</li><li>Address is copied to MAR using the address bus.</li><li>Instruction is fetched from RAM and copied to MDR using the data bus.</li><li>Instruction is copied to CIR.</li><li>CU decodes the instruction.</li><li>ALU executes calculations and result may be stored in ACC.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>FDE 顺序是主要给分点。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>CPU performance and embedded systems.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>Performance depends on bus width, number of cores, cache size and clock speed.</li><li>Embedded systems perform a dedicated function.</li><li>General-purpose computers perform many different tasks.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>CPU factors 四个；embedded = dedicated。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c3-3.2"><h2>3.2 Input / Output Devices and Control</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Sensor</div><div><span class="tick">✓</span>ADC/DAC</div><div><span class="tick">✓</span>Actuator</div><div><span class="tick">✓</span>Monitoring vs control</div><div><span class="tick">✓</span>Control system steps</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Control system process.</h4><span class="marks">Expected marks: 5–7</span></div>
+      <ul><li>Sensor reads a physical property.</li><li>ADC converts analogue data into digital form.</li><li>Microprocessor compares data with stored value.</li><li>Microprocessor sends signal if action is required.</li><li>Actuator performs physical action.</li><li>Process repeats continuously.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>scenario answer = sensor → ADC → microprocessor → compare → actuator。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c3-3.3"><h2>3.3 Data Storage</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Primary/secondary storage</div><div><span class="tick">✓</span>Magnetic/solid-state/optical</div><div><span class="tick">✓</span>Virtual memory</div><div><span class="tick">✓</span>Cloud storage</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Virtual memory.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Used when RAM is full or insufficient.</li><li>Secondary storage is partitioned to create virtual memory / swap space.</li><li>The OS splits the program into pages.</li><li>Oldest/not required pages move from RAM to swap space.</li><li>Required pages can be moved back to RAM.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>virtual memory = secondary storage used to extend RAM.</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Cloud storage.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>Data is stored on a collection of servers.</li><li>Servers are often maintained by a third-party company.</li><li>Data is accessed remotely using an internet connection.</li><li>Benefits: access anywhere, no external storage, large capacity, remote backup.</li><li>Drawbacks: needs stable internet, cost, provider failure risk.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>cloud = remote servers + internet access。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c3-3.4"><h2>3.4 Network Hardware</h2>
+<div class="check-grid"><div><span class="tick">✓</span>NIC/WNIC</div><div><span class="tick">✓</span>MAC/IP</div><div><span class="tick">✓</span>Static/dynamic IP</div><div><span class="tick">✓</span>Router</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Network hardware.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>NIC contains the MAC address and connects a device to a network.</li><li>WNIC connects wirelessly.</li><li>A MAC address identifies the device/interface.</li><li>An IP address identifies network location.</li><li>A router examines packet destination IP addresses and chooses routes.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>NIC = connect + MAC；router = route packets。</div>
+    </article>
+    
+</section>
+
+      <section class="panel" id="c3-selfcheck">
+        <h2>Self-check / 自检题</h2>
+        <div class="selfcheck"><details><summary>What does an ADC do?</summary><p>Converts analogue data into digital data.</p></details><details><summary>State two CPU performance factors.</summary><p>Clock speed, cache size, number of cores, bus width.</p></details><details><summary>What is virtual memory used for?</summary><p>To allow programs to run when RAM is insufficient.</p></details></div>
+      </section>
+    </section>
+    
+    <section class="chapter-view" id="c4" data-title="Chapter 4: Software" data-subnav='<a href="#c4-4.1" data-scroll="c4-4.1">4.1 Software and Interrupts</a><a href="#c4-4.2" data-scroll="c4-4.2">4.2 Languages, Translators and IDEs</a>'>
+      <header class="chapter-hero">
+        <span class="badge">Theory Checklist</span>
+        <h1>Chapter 4: Software<br><span>第 4 章：软件</span></h1>
+        <p>Compare software types, explain interrupts, programming languages, translators and IDE functions.</p>
+      </header>
+      <section class="panel" id="c4-map">
+        <h2>Chapter Exam Map / 本章考试地图</h2>
+        <p>Compare software types, explain interrupts, programming languages, translators and IDE functions.</p>
+      </section>
+      <section class="panel" id="c4-checklist">
+        <h2>Syllabus Checklist / 考点清单</h2>
+        <div class="check-grid"><div><span class="tick">✓</span>4.1 Types of software and interrupts</div><div><span class="tick">✓</span>4.2 Programming languages, translators and IDEs</div></div>
+      </section>
+      <section class="panel" id="c4-frequency">
+        <h2>Frequency Analysis / 考点频率分析</h2>
+        <p class="note">Teaching-use frequency bands, based on syllabus emphasis, PDF checklist density and common marking-point style. 这是教学用频率，不是精确统计百分比。</p>
+        <table class="freq"><thead><tr><th>Topic</th><th>Frequency</th><th>Why it matters</th></tr></thead><tbody><tr><td>Compiler vs interpreter</td><td><span class="freq-tag high">High</span></td><td>Common comparison.</td></tr><tr><td>IDE functions</td><td><span class="freq-tag high">High</span></td><td>Common list/describe topic.</td></tr><tr><td>System/application software</td><td><span class="freq-tag medium">Medium</span></td><td>Definition and comparison.</td></tr><tr><td>Interrupts</td><td><span class="freq-tag medium">Medium</span></td><td>Process question.</td></tr></tbody></table>
+      </section>
+      
+<section class="panel sub" id="c4-4.1"><h2>4.1 Types of Software and Interrupts</h2>
+<div class="check-grid"><div><span class="tick">✓</span>System software</div><div><span class="tick">✓</span>Application software</div><div><span class="tick">✓</span>Device driver</div><div><span class="tick">✓</span>Firmware</div><div><span class="tick">✓</span>Utility software</div><div><span class="tick">✓</span>Interrupts</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>System software and application software.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>System software manages / maintains hardware.</li><li>It provides a platform for application software.</li><li>Application software allows users to perform specific tasks.</li><li>System software provides services for the computer; application software provides services for the user.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>system = computer/hardware；application = user task。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Firmware, drivers and utility software.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>A device driver translates data into a format understood by hardware.</li><li>Firmware is stored in ROM and stores startup / low-level hardware instructions.</li><li>Utility software maintains/manages a computer system.</li><li>Anti-virus detects, prevents and removes malware.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>driver = OS-hardware；firmware = ROM；utility = maintenance。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Interrupts.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>An interrupt is a signal sent to the processor to request attention.</li><li>The processor completes the current FDE cycle.</li><li>The current contents / registers are stored.</li><li>The interrupt service routine is executed.</li><li>The previous process is restored and continues.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>interrupt process = signal → save → ISR → restore。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c4-4.2"><h2>4.2 Programming Languages, Translators and IDEs</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Low-level/high-level</div><div><span class="tick">✓</span>Machine code</div><div><span class="tick">✓</span>Assembly/mnemonics</div><div><span class="tick">✓</span>Assembler</div><div><span class="tick">✓</span>Compiler/interpreter</div><div><span class="tick">✓</span>IDE</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Programming languages.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>Low-level languages communicate directly with processor/hardware.</li><li>Machine code is processed by the processor.</li><li>Assembly language uses mnemonics.</li><li>High-level languages use English-like statements and are easier for humans.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>low-level = hardware；high-level = human-friendly。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Compiler and interpreter.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>A compiler translates the whole program before execution.</li><li>It produces executable files and an error report.</li><li>All errors must be fixed before execution.</li><li>An interpreter translates and executes one line at a time.</li><li>It stops when an error is found and allows testing during development.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>compiler whole program；interpreter line by line。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>IDE functions.</h4><span class="marks">Expected marks: 4–7</span></div>
+      <ul><li>Code editor.</li><li>Run-time environment.</li><li>Built-in translators.</li><li>Error diagnostics.</li><li>Auto-completion.</li><li>Auto-correction.</li><li>Pretty print.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>IDE 列举题，写功能即可。</div>
+    </article>
+    
+</section>
+
+      <section class="panel" id="c4-selfcheck">
+        <h2>Self-check / 自检题</h2>
+        <div class="selfcheck"><details><summary>What does a compiler do?</summary><p>Translates the whole program into machine code and may produce executable files.</p></details><details><summary>State two IDE functions.</summary><p>Code editor, run-time environment, translator, error diagnostics, auto-completion.</p></details><details><summary>What is firmware stored in?</summary><p>ROM.</p></details></div>
+      </section>
+    </section>
+    
+    <section class="chapter-view" id="c5" data-title="Chapter 5: Internet, Digital Currency and Cyber Security" data-subnav='<a href="#c5-5.1" data-scroll="c5-5.1">5.1 Internet and WWW</a><a href="#c5-5.2" data-scroll="c5-5.2">5.2 Digital Currency</a><a href="#c5-5.3" data-scroll="c5-5.3">5.3 Cyber Security</a>'>
+      <header class="chapter-hero">
+        <span class="badge">Theory Checklist</span>
+        <h1>Chapter 5: Internet, Digital Currency and Cyber Security<br><span>第 5 章：互联网、数字货币与网络安全</span></h1>
+        <p>Explain web retrieval/cookies, digital currency/blockchain and cyber security attacks/defences.</p>
+      </header>
+      <section class="panel" id="c5-map">
+        <h2>Chapter Exam Map / 本章考试地图</h2>
+        <p>Explain web retrieval/cookies, digital currency/blockchain and cyber security attacks/defences.</p>
+      </section>
+      <section class="panel" id="c5-checklist">
+        <h2>Syllabus Checklist / 考点清单</h2>
+        <div class="check-grid"><div><span class="tick">✓</span>5.1 Internet and WWW</div><div><span class="tick">✓</span>5.2 Digital Currency</div><div><span class="tick">✓</span>5.3 Cyber Security</div></div>
+      </section>
+      <section class="panel" id="c5-frequency">
+        <h2>Frequency Analysis / 考点频率分析</h2>
+        <p class="note">Teaching-use frequency bands, based on syllabus emphasis, PDF checklist density and common marking-point style. 这是教学用频率，不是精确统计百分比。</p>
+        <table class="freq"><thead><tr><th>Topic</th><th>Frequency</th><th>Why it matters</th></tr></thead><tbody><tr><td>DNS and cookies</td><td><span class="freq-tag high">High</span></td><td>Core web process/definition questions.</td></tr><tr><td>Cyber attacks and defences</td><td><span class="freq-tag high">High</span></td><td>Large scenario/list questions.</td></tr><tr><td>Blockchain diagrams</td><td><span class="freq-tag medium">Medium</span></td><td>PDF includes draw-and-annotate blockchain task.</td></tr></tbody></table>
+      </section>
+      
+<section class="panel sub" id="c5-5.1"><h2>5.1 The Internet and WWW</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Internet vs WWW</div><div><span class="tick">✓</span>URL</div><div><span class="tick">✓</span>Browser/server</div><div><span class="tick">✓</span>DNS</div><div><span class="tick">✓</span>Cookies</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Internet, WWW, URL and browser.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>The Internet is the infrastructure connecting devices.</li><li>The WWW is a collection of web pages/websites accessed using the Internet.</li><li>A URL is a text-based address with protocol, domain name and file name.</li><li>A web browser renders HTML to display web pages.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>Internet ≠ WWW；URL 三部分。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>DNS process.</h4><span class="marks">Expected marks: 5–7</span></div>
+      <ul><li>User enters URL into browser.</li><li>Browser sends URL to DNS.</li><li>DNS searches for corresponding IP address.</li><li>If not found, another DNS is queried.</li><li>DNS returns IP address.</li><li>Browser requests the page from the web server.</li><li>Web server returns the web page and browser renders HTML.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>DNS = URL → IP address。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Cookies.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>A cookie is a small text file generated by a web server and stored by the browser.</li><li>It stores user information such as login details, shopping cart, preferences and viewed items.</li><li>Session cookies are deleted when the browser is closed.</li><li>Persistent cookies are stored until they expire or are deleted.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>cookie = server generated + browser stored。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c5-5.2"><h2>5.2 Digital Currency</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Digital currency</div><div><span class="tick">✓</span>Cryptocurrency</div><div><span class="tick">✓</span>Similarities/differences</div><div><span class="tick">✓</span>Blockchain</div><div><span class="tick">✓</span>Block contents</div><div><span class="tick">✓</span>Hash, genesis block, proof-of-work, integrity</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Digital currency and cryptocurrency.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Digital currency exists only electronically, not physically.</li><li>It may be centralised or decentralised and is usually encrypted.</li><li>Cryptocurrency uses cryptography to track/store transactions.</li><li>Cryptocurrency is decentralised and uses block chaining / digital ledgers.</li><li>Transactions are publicly available and can be tracked.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>digital currency broader；cryptocurrency = cryptography + decentralised + blockchain。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Blockchain.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>A blockchain is a decentralised database.</li><li>It acts as a shared ledger by tracking each transaction.</li><li>It stores a series of time-stamped transaction records / blocks.</li><li>A block contains transaction data, timestamp, hash value and previous hash value.</li><li>Changing a block changes its hash and makes later blocks invalid.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>blockchain integrity depends on hash links.</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c5-5.3"><h2>5.3 Cyber Security</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Brute-force</div><div><span class="tick">✓</span>Data interception</div><div><span class="tick">✓</span>DDoS</div><div><span class="tick">✓</span>Hacking</div><div><span class="tick">✓</span>Malware</div><div><span class="tick">✓</span>Pharming</div><div><span class="tick">✓</span>Phishing</div><div><span class="tick">✓</span>Social engineering</div><div><span class="tick">✓</span>Defences</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Brute-force and data interception.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Brute-force systematically tries all possible combinations until the password is found.</li><li>Prevention: strong password, login attempt limit, firewall/proxy, two-step verification, biometrics.</li><li>Data interception steals data by tapping into wired/wireless links.</li><li>Prevention: SSL/HTTPS, strong Wi-Fi passwords, avoid public Wi-Fi, proxy/firewall.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>attack + strategy + prevention。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>DDoS, hacking and malware.</h4><span class="marks">Expected marks: 5–8</span></div>
+      <ul><li>DDoS floods a server with requests using many bots in a botnet.</li><li>It prevents normal users from accessing the server.</li><li>Hacking is illegal/unauthorised access to a computer system.</li><li>Malware affects normal computer operation and includes virus, worm, Trojan, spyware, adware and ransomware.</li><li>Prevention includes malware checker, firewall/proxy, filters, strong passwords, biometrics and two-step verification.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>DDoS = botnet flood; malware types must be listed.</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Pharming, phishing and social engineering.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Pharming redirects users to a fake website.</li><li>Phishing uses fraudulent messages to trick users into revealing information.</li><li>Social engineering manipulates people into giving confidential information or performing actions.</li><li>Defences include checking URL, checking spelling/tone, privacy settings and authentication.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>三者都与 deception/tricking users 有关。</div>
+    </article>
+    
+</section>
+
+      <section class="panel" id="c5-selfcheck">
+        <h2>Self-check / 自检题</h2>
+        <div class="selfcheck"><details><summary>What does DNS do?</summary><p>Resolves a URL/domain name to an IP address.</p></details><details><summary>State two items inside a block.</summary><p>Transaction data, timestamp, hash value, previous hash value.</p></details><details><summary>What is a DDoS attack?</summary><p>Flooding a server/network with requests, often using a botnet, to prevent access.</p></details></div>
+      </section>
+    </section>
+    
+    <section class="chapter-view" id="c6" data-title="Chapter 6: Automated Systems, Robotics and AI" data-subnav='<a href="#c6-6.1" data-scroll="c6-6.1">6.1 Automated Systems</a><a href="#c6-6.2" data-scroll="c6-6.2">6.2 Robotics</a><a href="#c6-6.3" data-scroll="c6-6.3">6.3 Artificial Intelligence</a>'>
+      <header class="chapter-hero">
+        <span class="badge">Theory Checklist</span>
+        <h1>Chapter 6: Automated Systems, Robotics and AI<br><span>第 6 章：自动化系统、机器人与人工智能</span></h1>
+        <p>Describe automated systems, robotics and AI/expert systems.</p>
+      </header>
+      <section class="panel" id="c6-map">
+        <h2>Chapter Exam Map / 本章考试地图</h2>
+        <p>Describe automated systems, robotics and AI/expert systems.</p>
+      </section>
+      <section class="panel" id="c6-checklist">
+        <h2>Syllabus Checklist / 考点清单</h2>
+        <div class="check-grid"><div><span class="tick">✓</span>6.1 Automated Systems</div><div><span class="tick">✓</span>6.2 Robotics</div><div><span class="tick">✓</span>6.3 Artificial Intelligence</div></div>
+      </section>
+      <section class="panel" id="c6-frequency">
+        <h2>Frequency Analysis / 考点频率分析</h2>
+        <p class="note">Teaching-use frequency bands, based on syllabus emphasis, PDF checklist density and common marking-point style. 这是教学用频率，不是精确统计百分比。</p>
+        <table class="freq"><thead><tr><th>Topic</th><th>Frequency</th><th>Why it matters</th></tr></thead><tbody><tr><td>Control system process</td><td><span class="freq-tag high">High</span></td><td>Scenario questions.</td></tr><tr><td>AI and expert systems</td><td><span class="freq-tag high">High</span></td><td>Definition/components/process questions.</td></tr><tr><td>Robotics</td><td><span class="freq-tag medium">Medium</span></td><td>Advantages/disadvantages questions.</td></tr></tbody></table>
+      </section>
+      
+<section class="panel sub" id="c6-6.1"><h2>6.1 Automated Systems</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Monitoring system</div><div><span class="tick">✓</span>Control system</div><div><span class="tick">✓</span>Sensor</div><div><span class="tick">✓</span>ADC/DAC</div><div><span class="tick">✓</span>Actuator</div><div><span class="tick">✓</span>Continuous loop</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Monitoring vs control system.</h4><span class="marks">Expected marks: 3–5</span></div>
+      <ul><li>A monitoring system observes and records data.</li><li>It does not take action to change the environment.</li><li>A control system uses data to take action.</li><li>A control system uses an actuator to change the physical environment.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>monitoring = observe; control = action。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Control system process.</h4><span class="marks">Expected marks: 5–7</span></div>
+      <ul><li>Sensor measures a physical property.</li><li>ADC converts analogue data into digital form.</li><li>Microprocessor compares sensor data with stored value.</li><li>Microprocessor sends a signal if action is needed.</li><li>Actuator performs the physical action.</li><li>The process repeats continuously.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>sensor → ADC → microprocessor → compare → actuator。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c6-6.2"><h2>6.2 Robotics</h2>
+<div class="check-grid"><div><span class="tick">✓</span>Robots in manufacturing</div><div><span class="tick">✓</span>Advantages/disadvantages</div><div><span class="tick">✓</span>Autonomous vehicles</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Robots.</h4><span class="marks">Expected marks: 4–6</span></div>
+      <ul><li>Robots can work continuously without breaks.</li><li>They can be accurate and consistent.</li><li>They can work in dangerous environments.</li><li>They have high setup cost.</li><li>They may need maintenance and specialist programming.</li><li>They may replace human workers.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>机器人优缺点要 balance。</div>
+    </article>
+    
+</section>
+<section class="panel sub" id="c6-6.3"><h2>6.3 Artificial Intelligence</h2>
+<div class="check-grid"><div><span class="tick">✓</span>AI definition</div><div><span class="tick">✓</span>AI characteristics</div><div><span class="tick">✓</span>Narrow/general/strong AI</div><div><span class="tick">✓</span>Speech recognition</div><div><span class="tick">✓</span>Expert system components</div></div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Artificial Intelligence.</h4><span class="marks">Expected marks: 3–4</span></div>
+      <ul><li>AI is a branch of computer science.</li><li>It simulates intelligent human behaviours.</li><li>Examples include learning, reasoning and adapting.</li><li>AI uses data, rules and the ability to learn/reason/adapt.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>AI = simulation of intelligent human behaviour。</div>
+    </article>
+    
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Expert system.</h4><span class="marks">Expected marks: 5–8</span></div>
+      <ul><li>An expert system is a subset of AI.</li><li>It mimics human decision-making using expert knowledge.</li><li>Components include interface, knowledge base, rule base, inference engine and explanation system.</li><li>The inference engine applies rules to facts in the knowledge base.</li><li>The explanation system shows how the conclusion was reached.</li></ul>
+      <div class="analysis"><strong>Marking Points / 给分点拆解：</strong>expert system components roles 必须区分。</div>
+    </article>
+    
+</section>
+
+      <section class="panel" id="c6-selfcheck">
+        <h2>Self-check / 自检题</h2>
+        <div class="selfcheck"><details><summary>What is the difference between monitoring and control?</summary><p>Monitoring records/observes; control acts using an actuator.</p></details><details><summary>Name four expert system components.</summary><p>Interface, knowledge base, rule base, inference engine, explanation system.</p></details><details><summary>State two characteristics of AI.</summary><p>Collection of data; rules; ability to learn; ability to reason/adapt.</p></details></div>
+      </section>
+    </section>
+    
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CHAPTER 7 — Algorithm Design & Problem-Solving
+════════════════════════════════════════════════════════════ -->
+<section class="chapter-view" id="p7"
+  data-title="Chapter 7: Algorithm Design &amp; Problem-Solving"
+  data-subnav='
+    <a href="#" data-scroll="p7-pdlc">7.1 PDLC</a>
+    <a href="#" data-scroll="p7-decomp">7.2 Key Concepts</a>
+    <a href="#" data-scroll="p7-vars">7.3 Variables &amp; Data</a>
+    <a href="#" data-scroll="p7-loops">7.4 Control Structures</a>
+    <a href="#" data-scroll="p7-valid">7.5 Validation &amp; Testing</a>
+    <a href="#" data-scroll="p7-errors">7.6 Errors &amp; Trace</a>
+  '>
+  <header class="chapter-hero">
+    <span class="badge">Programming Definitions</span>
+    <h1>Chapter 7: Algorithm Design &amp; Problem-Solving<br><span>第 7 章：算法设计与问题解决</span></h1>
+    <p>Master every definition that can appear in short-answer questions — with the exact Cambridge mark-scheme wording.</p>
+  </header>
+
+  <section class="panel" id="p7-freq">
+    <h2>Frequency Analysis / 高频定义</h2>
+    <table class="freq"><thead><tr><th>Term</th><th>Frequency</th><th>Past-paper evidence</th></tr></thead><tbody>
+      <tr><td>Variable / Constant</td><td><span class="freq-tag high">High</span></td><td>2023 F/M Q4: "describe variables and constants" — 3 marks</td></tr>
+      <tr><td>Validation types (range/length/presence)</td><td><span class="freq-tag high">High</span></td><td>Every series — at least one validation question</td></tr>
+      <tr><td>Test data types (normal/abnormal/extreme/boundary)</td><td><span class="freq-tag high">High</span></td><td>2023 F/M Q3 — 3 marks</td></tr>
+      <tr><td>PDLC stages</td><td><span class="freq-tag medium">Medium</span></td><td>2022–2025 occasional "state the stage" questions</td></tr>
+      <tr><td>Error types (syntax/logic/runtime)</td><td><span class="freq-tag medium">Medium</span></td><td>2023–2025 error-identification questions</td></tr>
+      <tr><td>Abstraction / Decomposition</td><td><span class="freq-tag low">Low</span></td><td>2025 M/J Q1 "what is abstraction" — 1 mark MCQ</td></tr>
+    </tbody></table>
+  </section>
+
+  <!-- 7.1 PDLC -->
+  <section class="panel sub" id="p7-pdlc">
+    <h2>7.1 Program Development Life Cycle (PDLC) / 程序开发生命周期</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>PDLC</div>
+      <div><span class="tick">✓</span>Analysis</div>
+      <div><span class="tick">✓</span>Design</div>
+      <div><span class="tick">✓</span>Coding (Code)</div>
+      <div><span class="tick">✓</span>Testing</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>PDLC — Program Development Life Cycle</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The <strong><u>stages</u></strong> used to develop a computer program or system.</li>
+        <li>Limited to (IGCSE): <strong><u>analysis, design, coding and testing</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Must name the four correct stages. "Maintenance" is NOT required for IGCSE.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Analysis</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The stage where the <strong><u>problem is identified</u></strong> and understood.</li>
+        <li>Involves <strong><u>abstraction</u></strong> and <strong><u>decomposition</u></strong> of the problem.</li>
+        <li>Identifies and documents the <strong><u>requirements</u></strong> of the solution.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Key words — identify, abstraction, decomposition, requirements.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Design</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The stage where the <strong><u>solution is planned</u></strong> before coding begins.</li>
+        <li>Uses tools such as <strong><u>structure diagrams, flowcharts and pseudocode</u></strong>.</li>
+        <li>Breaks the system into <strong><u>sub-systems</u></strong> and defines their interactions.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Tools = structure diagram / flowchart / pseudocode.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Coding (Code)</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>The stage where <strong><u>program code is written</u></strong> based on the design.</li>
+        <li>Involves <strong><u>iterative testing</u></strong> — testing the code as it is written.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Distinguish from testing stage — coding uses iterative (informal) testing during development.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Testing</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The stage where <strong><u>program code is tested</u></strong> using prepared test data.</li>
+        <li>Uses <strong><u>normal, abnormal, extreme and boundary</u></strong> test data.</li>
+        <li>Checks that the program works correctly and <strong><u>rejects invalid input</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Must mention types of test data for higher marks.</div>
+    </article>
+  </section>
+
+  <!-- 7.2 Key Concepts -->
+  <section class="panel sub" id="p7-decomp">
+    <h2>7.2 Key Problem-Solving Concepts / 核心概念</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Algorithm</div>
+      <div><span class="tick">✓</span>Abstraction</div>
+      <div><span class="tick">✓</span>Decomposition</div>
+      <div><span class="tick">✓</span>Structure diagram</div>
+      <div><span class="tick">✓</span>Flowchart</div>
+      <div><span class="tick">✓</span>Pseudocode</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Algorithm</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>sequence of steps</u></strong> or instructions that can be followed to solve a problem.</li>
+        <li>Each step is <strong><u>precise, unambiguous</u></strong> and produces a result in a finite number of steps.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> sequence of steps + precise/unambiguous + finite.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Abstraction</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Removing <strong><u>unnecessary details</u></strong> from a problem that are not relevant to the solution.</li>
+        <li>Part of the <strong><u>analysis</u></strong> stage of the PDLC.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2025 M/J Q1 MCQ answer = "removing details not relevant" (option D).</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Decomposition</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Breaking a problem down into <strong><u>smaller, manageable sub-problems</u></strong>.</li>
+        <li>Each sub-problem can be solved <strong><u>independently</u></strong>.</li>
+        <li>Used in both the <strong><u>analysis</u></strong> and <strong><u>design</u></strong> stages.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> smaller / manageable / independently.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Structure Diagram</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>hierarchical diagram</u></strong> showing how a system is broken into sub-systems, level by level.</li>
+        <li>The lowest level performs a <strong><u>single action</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> hierarchical + sub-systems + lowest level = single action.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Pseudocode</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A way of <strong><u>describing an algorithm</u></strong> using structured English, similar to a programming language.</li>
+        <li>Not a real programming language — <strong><u>not directly executable</u></strong>.</li>
+        <li>Keywords are in <strong><u>UPPER CASE</u></strong>; identifiers in <strong><u>PascalCase</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> structured English / not a real language / shows logic.</div>
+    </article>
+  </section>
+
+  <!-- 7.3 Variables & Data -->
+  <section class="panel sub" id="p7-vars">
+    <h2>7.3 Variables, Constants &amp; Data Types / 变量、常量与数据类型</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Variable</div>
+      <div><span class="tick">✓</span>Constant</div>
+      <div><span class="tick">✓</span>Identifier</div>
+      <div><span class="tick">✓</span>Declaration</div>
+      <div><span class="tick">✓</span>Assignment</div>
+      <div><span class="tick">✓</span>Integer</div>
+      <div><span class="tick">✓</span>Real</div>
+      <div><span class="tick">✓</span>Char</div>
+      <div><span class="tick">✓</span>String</div>
+      <div><span class="tick">✓</span>Boolean</div>
+      <div><span class="tick">✓</span>1D Array</div>
+      <div><span class="tick">✓</span>2D Array</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Variable</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>named storage location</u></strong> that holds a value.</li>
+        <li>The value <strong><u>can change</u></strong> during the execution of the program.</li>
+        <li>Accessed using its <strong><u>identifier</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2023 F/M Q4 — "value may change during execution". Must contrast with constant.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Constant</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>named storage location</u></strong> that holds a value.</li>
+        <li>The value <strong><u>cannot change</u></strong> during the execution of the program.</li>
+        <li>Makes code easier to <strong><u>read and update</u></strong> — change value in one place only.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2023 F/M Q4 — "value will remain the same". 2023 M/J Q1 MCQ — "cannot change during execution" = correct answer.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Identifier</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>The <strong><u>name</u></strong> given to a variable, constant, procedure or function in a program.</li>
+        <li>Should be <strong><u>meaningful</u></strong> — describe the data it stores.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> name / meaningful / used to access the value.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Integer</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A data type that stores a <strong><u>whole number</u></strong>, positive or negative, with <strong><u>no fractional part</u></strong>.</li>
+        <li>Examples: <code>42</code>, <code>-7</code>, <code>0</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2024 S21 MS — "a whole number" [1] + example [1].</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Real</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A data type that stores a number <strong><u>with a fractional (decimal) part</u></strong>.</li>
+        <li>Examples: <code>3.14</code>, <code>-2.5</code>, <code>0.0</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2024 S21 MS — "contains a fractional part" [1] + example [1].</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Char</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A data type that stores a <strong><u>single character</u></strong> (letter, digit or symbol).</li>
+        <li>Written in single quotes in pseudocode: <code>'A'</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> single character only — NOT a string.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>String</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A data type that stores a <strong><u>sequence of zero or more characters</u></strong>.</li>
+        <li>Written in double quotes: <code>"Hello"</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> sequence / zero or more characters.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Boolean</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A data type that stores one of exactly <strong><u>two logical values</u></strong>: <code>TRUE</code> or <code>FALSE</code>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> exactly two values — TRUE/FALSE only.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Array (1D)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>fixed-length</u></strong> collection of elements of the <strong><u>same data type</u></strong>.</li>
+        <li>Stored under a <strong><u>single identifier</u></strong> and accessed by an <strong><u>index number</u></strong>.</li>
+        <li>Example: <code>DECLARE Scores : ARRAY[1:30] OF INTEGER</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> fixed-length + same data type + single identifier + index.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Array (2D)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>An array accessed using <strong><u>two index numbers</u></strong> (row and column).</li>
+        <li>Represents data in a <strong><u>grid / table</u></strong> structure.</li>
+        <li>Example: <code>DECLARE Grid : ARRAY[1:3, 1:4] OF INTEGER</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> two indexes + grid/table structure.</div>
+    </article>
+  </section>
+
+  <!-- 7.4 Control Structures -->
+  <section class="panel sub" id="p7-loops">
+    <h2>7.4 Control Structures / 控制结构</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Sequence</div>
+      <div><span class="tick">✓</span>Selection</div>
+      <div><span class="tick">✓</span>Iteration</div>
+      <div><span class="tick">✓</span>Count-controlled loop (FOR)</div>
+      <div><span class="tick">✓</span>Pre-condition loop (WHILE)</div>
+      <div><span class="tick">✓</span>Post-condition loop (REPEAT)</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Sequence</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Instructions are executed <strong><u>in the order they are written</u></strong>, one after another.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> in order / one after another.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Selection</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A <strong><u>decision</u></strong> is made based on a condition, and different code is executed depending on the result.</li>
+        <li>Keywords: <code>IF…THEN…ELSE…ENDIF</code> or <code>CASE OF…ENDCASE</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> decision / condition / different path.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Iteration</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A <strong><u>block of code is repeated</u></strong> a number of times, depending on certain conditions.</li>
+        <li>Also called a <strong><u>loop</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> repeated / loop / condition.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Count-controlled loop (FOR)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Repeats a block of code a <strong><u>known, fixed number of times</u></strong>.</li>
+        <li>The condition is tested <strong><u>before each iteration</u></strong>.</li>
+        <li>Keyword: <code>FOR … TO … NEXT</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> known number of iterations / fixed count.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Pre-condition loop (WHILE)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The condition is tested <strong><u>before</u></strong> the loop body executes.</li>
+        <li>If the condition is <strong><u>false on the first test</u></strong>, the body <strong><u>never executes</u></strong> (0 iterations).</li>
+        <li>Keyword: <code>WHILE … DO … ENDWHILE</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> condition before / may never execute / WHILE.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Post-condition loop (REPEAT…UNTIL)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The condition is tested <strong><u>after</u></strong> the loop body executes.</li>
+        <li>The body always executes <strong><u>at least once</u></strong>.</li>
+        <li>Loop exits when the condition becomes <strong><u>TRUE</u></strong>.</li>
+        <li>Keyword: <code>REPEAT … UNTIL</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> condition after / at least once / exits when TRUE.</div>
+    </article>
+  </section>
+
+  <!-- 7.5 Validation & Testing -->
+  <section class="panel sub" id="p7-valid">
+    <h2>7.5 Validation, Verification &amp; Test Data / 验证与测试</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Validation</div>
+      <div><span class="tick">✓</span>Verification</div>
+      <div><span class="tick">✓</span>Presence check</div>
+      <div><span class="tick">✓</span>Range check</div>
+      <div><span class="tick">✓</span>Length check</div>
+      <div><span class="tick">✓</span>Type check</div>
+      <div><span class="tick">✓</span>Format check</div>
+      <div><span class="tick">✓</span>Check digit</div>
+      <div><span class="tick">✓</span>Normal data</div>
+      <div><span class="tick">✓</span>Abnormal data</div>
+      <div><span class="tick">✓</span>Extreme data</div>
+      <div><span class="tick">✓</span>Boundary data</div>
+      <div><span class="tick">✓</span>Trace table</div>
+      <div><span class="tick">✓</span>Dry run</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Validation</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>An automatic check performed by the <strong><u>program</u></strong> to ensure data is <strong><u>reasonable / sensible</u></strong>.</li>
+        <li>It checks that data falls within a <strong><u>specified set of criteria</u></strong>.</li>
+        <li>It <strong><u>cannot</u></strong> guarantee data is accurate — only that it is acceptable.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> automatic / reasonable / criteria. Do NOT say it checks accuracy.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Verification</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A check to ensure data has <strong><u>not changed</u></strong> during input or transfer.</li>
+        <li>Ensures data <strong><u>matches the original source</u></strong>.</li>
+        <li>Methods: <strong><u>double data entry</u></strong> (type twice and compare) or <strong><u>visual check</u></strong> (proofread on screen).</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> not changed / matches original / double entry or visual.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Presence check</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Checks that a <strong><u>required field has not been left blank</u></strong>.</li>
+        <li>Rejects data if the field is <strong><u>empty</u></strong>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Range check</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Checks that a value falls <strong><u>within a specified upper and lower boundary</u></strong>.</li>
+        <li>Example: age must be between <strong>0 and 130</strong> inclusive.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Length check</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Checks that the input has an <strong><u>acceptable number of characters</u></strong>.</li>
+        <li>Example: a password must be at least 6 characters long.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2025 M/J Q3: "check there are 10 characters; reject if too long/short".</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Type check</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Checks that the data is of the <strong><u>correct data type</u></strong> (e.g. integer, real, string).</li>
+        <li>Rejects data that is the <strong><u>wrong type</u></strong>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Format check</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Checks that data matches a <strong><u>specific pattern or structure</u></strong>.</li>
+        <li>Example: date must be in the format <code>dd/mm/yyyy</code>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Check digit</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>An <strong><u>extra digit added</u></strong> to a code (e.g. barcode, ISBN).</li>
+        <li>Calculated from the other digits; the calculation is <strong><u>repeated on receipt</u></strong> and compared.</li>
+        <li>Used to detect <strong><u>errors during input or transmission</u></strong>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Normal data</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Data that <strong><u>should be accepted</u></strong>; within the expected valid range.</li>
+        <li>Example (valid range 50–100): <strong>75, 80, 99</strong></li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Abnormal (erroneous) data</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Data that <strong><u>should be rejected</u></strong>; outside the expected type, format or range.</li>
+        <li>Example: <strong>'abc'</strong>, <strong>-5</strong>, <strong>200</strong> (for range 50–100)</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Extreme data</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>The <strong><u>largest or smallest acceptable value</u></strong> only — still within the valid range.</li>
+        <li>Example (valid range 50–100): <strong>50 or 100</strong></li>
+      </ul>
+      <div class="analysis"><strong>⚠ Key distinction:</strong> Extreme = acceptable boundary values only. Boundary = extreme <em>plus</em> the first rejected value.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Boundary data</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>The <strong><u>extreme (largest/smallest acceptable) value AND the first rejected value</u></strong> immediately outside that extreme.</li>
+        <li>Example (valid range 50–100): <strong>49 and 50</strong> (lower boundary); <strong>100 and 101</strong> (upper boundary).</li>
+        <li>Tests the exact point where the validation accepts/rejects.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Must give BOTH the acceptable and the rejected value for full marks.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Trace table</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A table used to record the changing values of <strong><u>variables</u></strong> at each step of an algorithm during a <strong><u>dry run</u></strong>.</li>
+        <li>Columns = variables and outputs; rows = values after each change.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Dry run</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Manually stepping through an algorithm <strong><u>without running it on a computer</u></strong>.</li>
+        <li>Used to <strong><u>trace</u></strong> variable values and identify logic errors.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- 7.6 Errors -->
+  <section class="panel sub" id="p7-errors">
+    <h2>7.6 Error Types / 错误类型</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Syntax error</div>
+      <div><span class="tick">✓</span>Logic error</div>
+      <div><span class="tick">✓</span>Runtime error</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Syntax error</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>An error that breaks the <strong><u>grammar rules</u></strong> of the programming language.</li>
+        <li>The program <strong><u>cannot compile or run</u></strong>.</li>
+        <li>Example: <code>OUTPU "Hello"</code> (missing T); missing <code>ENDIF</code></li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Logic error</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>An error in the <strong><u>design / reasoning</u></strong> of the algorithm.</li>
+        <li>The program <strong><u>runs but produces incorrect results</u></strong>.</li>
+        <li>Example: using <code>&gt;</code> instead of <code>&gt;=</code> in a boundary condition.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Runtime error</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>An error that causes the program to <strong><u>crash during execution</u></strong>.</li>
+        <li>No syntax error — but an <strong><u>illegal operation</u></strong> occurs when running.</li>
+        <li>Example: division by zero (<code>Total / Count</code> when <code>Count = 0</code>).</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="panel" id="p7-selfcheck">
+    <h2>Self-check / 自检题</h2>
+    <div class="selfcheck">
+      <details><summary>What are the four stages of the PDLC?</summary><p>Analysis, Design, Coding, Testing.</p></details>
+      <details><summary>State the difference between a variable and a constant.</summary><p>A variable can change during program execution; a constant cannot change during execution.</p></details>
+      <details><summary>What is the difference between extreme and boundary test data?</summary><p>Extreme = the largest/smallest acceptable value only. Boundary = extreme value AND the first rejected value immediately outside it.</p></details>
+      <details><summary>State the difference between validation and verification.</summary><p>Validation checks data is reasonable (automatic check by program). Verification checks data has not changed and matches the original source.</p></details>
+      <details><summary>A program runs but gives wrong answers. What type of error is this?</summary><p>Logic error.</p></details>
+    </div>
+  </section>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CHAPTER 8 — Programming
+════════════════════════════════════════════════════════════ -->
+<section class="chapter-view" id="p8"
+  data-title="Chapter 8: Programming"
+  data-subnav='
+    <a href="#" data-scroll="p8-ops">8.1 Operators &amp; I/O</a>
+    <a href="#" data-scroll="p8-strings">8.2 String Handling</a>
+    <a href="#" data-scroll="p8-subs">8.3 Subroutines</a>
+    <a href="#" data-scroll="p8-algos">8.4 Standard Algorithms</a>
+    <a href="#" data-scroll="p8-maintain">8.5 Maintainability</a>
+  '>
+  <header class="chapter-hero">
+    <span class="badge">Programming Definitions</span>
+    <h1>Chapter 8: Programming<br><span>第 8 章：编程</span></h1>
+    <p>All definitions tested in Paper 2 short-answer questions on programming concepts.</p>
+  </header>
+
+  <section class="panel" id="p8-freq">
+    <h2>Frequency Analysis / 高频定义</h2>
+    <table class="freq"><thead><tr><th>Term</th><th>Frequency</th><th>Past-paper evidence</th></tr></thead><tbody>
+      <tr><td>Procedure / Function / Parameter / Local / Global</td><td><span class="freq-tag high">High</span></td><td>2024 M/J S21 Q1 — matching question, 4 marks</td></tr>
+      <tr><td>Library routine (MOD, DIV, ROUND, RANDOM)</td><td><span class="freq-tag high">High</span></td><td>2023 M/J Q2 — "explain the purpose of MOD and RANDOM"</td></tr>
+      <tr><td>Maintainable program features</td><td><span class="freq-tag high">High</span></td><td>2024 F/M Q10 — "give three ways to create maintainable program", 6 marks</td></tr>
+      <tr><td>Linear search / Bubble sort</td><td><span class="freq-tag medium">Medium</span></td><td>2024 F/M Q3 — describe linear search and bubble sort</td></tr>
+      <tr><td>Arithmetic operators (MOD/DIV)</td><td><span class="freq-tag medium">Medium</span></td><td>2025 M/J Q3 — tick correct MOD/DIV operator</td></tr>
+    </tbody></table>
+  </section>
+
+  <!-- 8.1 Operators & I/O -->
+  <section class="panel sub" id="p8-ops">
+    <h2>8.1 Operators &amp; Input/Output / 运算符与输入输出</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Arithmetic operators (+, –, *, /, ^)</div>
+      <div><span class="tick">✓</span>MOD</div>
+      <div><span class="tick">✓</span>DIV</div>
+      <div><span class="tick">✓</span>Relational operators</div>
+      <div><span class="tick">✓</span>Logical operators (AND, OR, NOT)</div>
+      <div><span class="tick">✓</span>Input / Output</div>
+      <div><span class="tick">✓</span>Assignment</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>MOD</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Returns the <strong><u>remainder</u></strong> after integer division.</li>
+        <li>Example: <code>MOD(10, 3) = 1</code> &nbsp;|&nbsp; <code>MOD(8, 4) = 0</code></li>
+        <li>Python equivalent: <code>10 % 3</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2023 M/J Q2 — "returns the remainder of integer division". Also used for type check: <code>MOD(Num, 1) = 0</code> → Num is an integer.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>DIV</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Returns the <strong><u>integer quotient</u></strong> (whole number part) after division, discarding any remainder.</li>
+        <li>Example: <code>DIV(10, 3) = 3</code> &nbsp;|&nbsp; <code>DIV(7, 2) = 3</code></li>
+        <li>Python equivalent: <code>10 // 3</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> quotient / discards fractional part / integer result.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Relational operators</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Operators used to <strong><u>compare two values</u></strong>; always return a <strong><u>Boolean</u></strong> result.</li>
+        <li>Symbols: <code>=  &lt;&gt;  &lt;  &lt;=  &gt;  &gt;=</code></li>
+        <li><strong>Note:</strong> In pseudocode <code>=</code> means comparison; assignment uses <code>←</code>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Logical operators (AND, OR, NOT)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Operators that take <strong><u>Boolean operands</u></strong> and return a Boolean result.</li>
+        <li><code>AND</code>: TRUE only when <strong>both</strong> operands are TRUE.</li>
+        <li><code>OR</code>: TRUE when <strong>at least one</strong> operand is TRUE.</li>
+        <li><code>NOT</code>: <strong>reverses</strong> the Boolean value.</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- 8.2 String Handling -->
+  <section class="panel sub" id="p8-strings">
+    <h2>8.2 String Handling / 字符串处理</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Concatenation</div>
+      <div><span class="tick">✓</span>Substring / SUBSTRING</div>
+      <div><span class="tick">✓</span>LENGTH</div>
+      <div><span class="tick">✓</span>UCASE / LCASE</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Concatenation</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Joining two or more <strong><u>strings together</u></strong> to form a single string.</li>
+        <li>Pseudocode operator: <code>&amp;</code> &nbsp;|&nbsp; Python operator: <code>+</code></li>
+        <li>Example: <code>"Hello" &amp; " " &amp; "World"</code> → <code>"Hello World"</code></li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>SUBSTRING(str, start, length)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>Returns a <strong><u>section</u></strong> of a string, starting at position <strong><u>start</u></strong>, for <strong><u>length</u></strong> characters.</li>
+        <li><strong>Cambridge pseudocode: position 1 = first character</strong></li>
+        <li>Example: <code>SUBSTRING("Computer", 1, 4)</code> → <code>"Comp"</code></li>
+      </ul>
+      <div class="analysis"><strong>⚠ Python difference:</strong> Python uses 0-based indexing: <code>"Computer"[0:4]</code> → <code>"Comp"</code></div>
+    </article>
+  </section>
+
+  <!-- 8.3 Subroutines -->
+  <section class="panel sub" id="p8-subs">
+    <h2>8.3 Subroutines / 子程序</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Subroutine</div>
+      <div><span class="tick">✓</span>Procedure</div>
+      <div><span class="tick">✓</span>Function</div>
+      <div><span class="tick">✓</span>Parameter</div>
+      <div><span class="tick">✓</span>Local variable</div>
+      <div><span class="tick">✓</span>Global variable</div>
+      <div><span class="tick">✓</span>Library routine</div>
+      <div><span class="tick">✓</span>ROUND</div>
+      <div><span class="tick">✓</span>RANDOM / RAND</div>
+      <div><span class="tick">✓</span>INT</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Subroutine</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A <strong><u>named block of code</u></strong> that performs a specific task and can be <strong><u>called</u></strong> from anywhere in the program.</li>
+        <li>Includes both <strong><u>procedures</u></strong> and <strong><u>functions</u></strong>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Procedure</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A subroutine that <strong><u>may not return a value</u></strong>.</li>
+        <li>Called using the <code>CALL</code> keyword.</li>
+        <li>Performs an action; results can be through output or modifying global variables.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2024 M/J S21 Q1 matching — "subroutine that may not return a value" = Procedure. 2023 Specimen — same matching question.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Function</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A subroutine that <strong><u>always returns a single value</u></strong>.</li>
+        <li>Called <strong>without</strong> the <code>CALL</code> keyword — used inside an expression.</li>
+        <li>Defined with <code>FUNCTION … RETURNS &lt;type&gt; … ENDFUNCTION</code>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2023 F/M Q10c — "A function is defined once and called many times"; "define = setting up, call = using".</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Parameter</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>variable listed in a subroutine's definition</u></strong> that receives a value when the subroutine is called.</li>
+        <li>Also described as: "a value that a procedure <strong><u>expects you to supply</u></strong> when it is called."</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2024 M/J S21 Q1 — "a value that a procedure expects you to supply when called" = Parameter.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Local variable</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A variable <strong><u>declared inside a procedure or function</u></strong>.</li>
+        <li>Can <strong><u>only be accessed within</u></strong> that procedure/function.</li>
+        <li><strong><u>Destroyed</u></strong> when the procedure/function ends.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2023 F/M Q1 MCQ — "which word describes scope of variable declared in procedure?" → Local (option C).</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Global variable</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A variable <strong><u>declared outside all procedures and functions</u></strong>.</li>
+        <li>Can be accessed from <strong><u>any part of the program</u></strong>.</li>
+        <li>Persists throughout the <strong><u>entire execution</u></strong> of the program.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Library routine</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A <strong><u>standard subroutine</u></strong> that is <strong><u>pre-written and available for immediate use</u></strong>.</li>
+        <li>Part of the programming language's standard library.</li>
+        <li>Examples: <code>MOD</code>, <code>DIV</code>, <code>ROUND</code>, <code>RANDOM</code>, <code>INT</code></li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> Specimen 2023 — "a standard subroutine that is available for immediate use" = Library routine.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>ROUND(x, d)</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Returns the value <strong><u>x rounded to d decimal places</u></strong>.</li>
+        <li>Example: <code>ROUND(6.97354, 2)</code> → <code>6.97</code></li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>RANDOM() / RAND(n)</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li><code>RANDOM()</code>: returns a random <strong><u>real number between 0 and 1</u></strong> inclusive.</li>
+        <li><code>RAND(n)</code>: returns a random real number in the range <strong><u>0 ≤ result &lt; n</u></strong> (not inclusive of n).</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2023 M/J Q2 — "returns a random number" [1] + range boundary [1].</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>INT(x)</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>Returns the <strong><u>integer (whole number) part</u></strong> of x — <strong>truncates</strong>, does NOT round.</li>
+        <li>Example: <code>INT(27.9)</code> → <code>27</code></li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- 8.4 Standard Algorithms -->
+  <section class="panel sub" id="p8-algos">
+    <h2>8.4 Standard Algorithms / 标准算法</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Linear search</div>
+      <div><span class="tick">✓</span>Bubble sort</div>
+      <div><span class="tick">✓</span>Totalling</div>
+      <div><span class="tick">✓</span>Counting</div>
+      <div><span class="tick">✓</span>Average</div>
+      <div><span class="tick">✓</span>Maximum / Minimum</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Linear search</h4><span class="marks">Expected marks: 2–3</span></div>
+      <ul>
+        <li>Searches an array <strong><u>from the start to the end</u></strong>, checking each element in turn.</li>
+        <li>Stops when the <strong><u>target is found</u></strong> or the entire array has been checked.</li>
+        <li>Works on <strong><u>unsorted data</u></strong>; simple but slow for large arrays.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Bubble sort</h4><span class="marks">Expected marks: 2–4</span></div>
+      <ul>
+        <li>Repeatedly <strong><u>compares adjacent elements</u></strong> and <strong><u>swaps them</u></strong> if they are in the wrong order.</li>
+        <li>After each <strong><u>pass</u></strong>, the largest unsorted element moves to its correct position.</li>
+        <li>Uses a <strong><u>swap flag</u></strong>: if no swaps occur in a full pass, the array is sorted — exits early.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> adjacent + swap + pass + flag (early exit).</div>
+    </article>
+  </section>
+
+  <!-- 8.5 Maintainability -->
+  <section class="panel sub" id="p8-maintain">
+    <h2>8.5 Maintainable Programs / 可维护程序</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Maintainable program</div>
+      <div><span class="tick">✓</span>Meaningful identifier</div>
+      <div><span class="tick">✓</span>Comment (in code)</div>
+      <div><span class="tick">✓</span>Nested statement</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Maintainable program</h4><span class="marks">Expected marks: 3–6</span></div>
+      <ul>
+        <li>Use <strong><u>meaningful identifier names</u></strong> to clearly identify the purpose of variables, constants, arrays, procedures and functions.</li>
+        <li>Use <strong><u>comments</u></strong> to explain the purpose of each section of code.</li>
+        <li>Use <strong><u>procedures and functions</u></strong> to avoid repeated code and simplify logic.</li>
+        <li>Use <strong><u>indentation and white space</u></strong> to make the structure of the code clear.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> 2024 F/M Q10 — 6-mark question. Each bullet = 1 mark, usually paired with explanation. "use meaningful names … clearly identify purpose" = 2 marks.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Meaningful identifier</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>An identifier name that <strong><u>describes the data it stores</u></strong> or the task it performs.</li>
+        <li>Example: <code>StudentMark</code> instead of <code>x</code>; <code>TotalWeight</code> instead of <code>t</code>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Comment (in code)</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A note written in the source code that <strong><u>explains what the code does</u></strong>.</li>
+        <li><strong><u>Ignored by the compiler/interpreter</u></strong> — not executed.</li>
+        <li>Pseudocode: <code>// comment text</code></li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Nested statement</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A control structure placed <strong><u>inside</u></strong> another control structure.</li>
+        <li>Example: an <code>IF</code> statement inside a <code>FOR</code> loop, or a <code>FOR</code> loop inside a <code>WHILE</code> loop.</li>
+        <li>IGCSE: maximum <strong><u>three levels</u></strong> of nesting.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="panel" id="p8-selfcheck">
+    <h2>Self-check / 自检题</h2>
+    <div class="selfcheck">
+      <details><summary>What is the difference between a procedure and a function?</summary><p>A procedure may not return a value; a function always returns exactly one value. Use CALL for procedures; call functions inside expressions (no CALL).</p></details>
+      <details><summary>What does MOD(10, 3) return?</summary><p>1 (the remainder after dividing 10 by 3).</p></details>
+      <details><summary>What does DIV(10, 3) return?</summary><p>3 (the integer quotient — the whole number part of 10 ÷ 3).</p></details>
+      <details><summary>What is the scope of a local variable?</summary><p>Can only be accessed within the procedure/function where it was declared.</p></details>
+      <details><summary>Give two features that make a program maintainable.</summary><p>Meaningful identifier names; comments; procedures/functions to avoid repetition; indentation.</p></details>
+      <details><summary>State the purpose of a library routine.</summary><p>A pre-written, standard subroutine available for immediate use — e.g. MOD, ROUND, RANDOM.</p></details>
+    </div>
+  </section>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CHAPTER 9 — Databases
+════════════════════════════════════════════════════════════ -->
+<section class="chapter-view" id="p9"
+  data-title="Chapter 9: Databases"
+  data-subnav='
+    <a href="#" data-scroll="p9-struct">9.1 Database Structure</a>
+    <a href="#" data-scroll="p9-sql">9.2 SQL</a>
+  '>
+  <header class="chapter-hero">
+    <span class="badge">Programming Definitions</span>
+    <h1>Chapter 9: Databases<br><span>第 9 章：数据库</span></h1>
+    <p>Key definitions and SQL concepts tested in Paper 2 database questions.</p>
+  </header>
+
+  <section class="panel" id="p9-freq">
+    <h2>Frequency Analysis / 高频考点</h2>
+    <table class="freq"><thead><tr><th>Term/Skill</th><th>Frequency</th><th>Past-paper evidence</th></tr></thead><tbody>
+      <tr><td>Primary key — identify and justify</td><td><span class="freq-tag high">High</span></td><td>Every series — "state one reason why X is the primary key" = 1 mark (always "unique identifier")</td></tr>
+      <tr><td>Count fields and records</td><td><span class="freq-tag high">High</span></td><td>Every series — "state number of fields/records" = 1–2 marks</td></tr>
+      <tr><td>Data types for given fields</td><td><span class="freq-tag high">High</span></td><td>Every series — "complete the table by writing one field for each data type"</td></tr>
+      <tr><td>Complete an SQL SELECT statement</td><td><span class="freq-tag high">High</span></td><td>Every series — fill in SELECT / FROM / WHERE / ORDER BY = 4–5 marks</td></tr>
+      <tr><td>SQL with SUM / COUNT</td><td><span class="freq-tag medium">Medium</span></td><td>2024 M/J, 2023 M/J — aggregate function questions</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="panel sub" id="p9-struct">
+    <h2>9.1 Database Structure / 数据库结构</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>Database</div>
+      <div><span class="tick">✓</span>Table</div>
+      <div><span class="tick">✓</span>Field</div>
+      <div><span class="tick">✓</span>Record</div>
+      <div><span class="tick">✓</span>Primary key</div>
+      <div><span class="tick">✓</span>Query</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Database</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>An organised <strong><u>collection of related data</u></strong> stored in a structured way.</li>
+        <li>Allows data to be easily <strong><u>stored, searched, sorted and retrieved</u></strong>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Table</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A structure within a database that stores data in <strong><u>rows and columns</u></strong>.</li>
+        <li>Each table stores data about a <strong><u>single entity</u></strong>.</li>
+      </ul>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Field</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A <strong><u>single column</u></strong> in a database table.</li>
+        <li>Stores one <strong><u>attribute</u></strong> for every record in the table.</li>
+      </ul>
+      <div class="analysis"><strong>Exam tip:</strong> "How many fields?" = count the column headers (not the data rows).</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Record</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A <strong><u>single row</u></strong> in a database table.</li>
+        <li>A collection of <strong><u>related fields</u></strong> that describe one item or entity.</li>
+      </ul>
+      <div class="analysis"><strong>Exam tip:</strong> "How many records?" = count the data rows (not the header row).</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Primary key</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li>A field that <strong><u>uniquely identifies</u></strong> each record in a database table.</li>
+        <li>No two records can have the <strong><u>same primary key value</u></strong>.</li>
+        <li>Cannot be <strong><u>null (empty)</u></strong>.</li>
+      </ul>
+      <div class="analysis"><strong>Marking Points:</strong> "It is a unique identifier" or "no two records have the same value" = 1 mark (always same wording across all years).</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>Query</h4><span class="marks">Expected marks: 1</span></div>
+      <ul>
+        <li>A <strong><u>request to retrieve, filter or manipulate data</u></strong> from a database.</li>
+        <li>Written using <strong><u>SQL</u></strong> (Structured Query Language).</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="panel sub" id="p9-sql">
+    <h2>9.2 SQL — Structured Query Language / 结构化查询语言</h2>
+    <div class="check-grid">
+      <div><span class="tick">✓</span>SELECT … FROM</div>
+      <div><span class="tick">✓</span>WHERE</div>
+      <div><span class="tick">✓</span>ORDER BY ASC / DESC</div>
+      <div><span class="tick">✓</span>AND / OR</div>
+      <div><span class="tick">✓</span>COUNT</div>
+      <div><span class="tick">✓</span>SUM</div>
+    </div>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>SQL — Full Query Structure</h4><span class="marks">Expected marks: 4–5</span></div>
+      <ul>
+        <li><code>SELECT</code> — specify which <strong><u>fields (columns)</u></strong> to return. Use <code>*</code> for all fields.</li>
+        <li><code>FROM</code> — specify the <strong><u>table</u></strong> to query.</li>
+        <li><code>WHERE</code> — filter records: only return rows where the <strong><u>condition is TRUE</u></strong>.</li>
+        <li><code>ORDER BY … ASC / DESC</code> — sort results in <strong><u>ascending or descending</u></strong> order.</li>
+        <li><code>AND</code> / <code>OR</code> — combine multiple conditions.</li>
+      </ul>
+      <div class="analysis"><strong>Common pitfalls:</strong> String values in WHERE must use quotes: <code>WHERE Brand = 'Samsung'</code>. ORDER BY always comes AFTER WHERE. SELECT * returns ALL fields.</div>
+    </article>
+
+    <article class="answer-card">
+      <div class="answer-head"><h4>COUNT and SUM</h4><span class="marks">Expected marks: 1–2</span></div>
+      <ul>
+        <li><code>COUNT(field)</code> — returns the <strong><u>number of records</u></strong> matching the criteria.</li>
+        <li><code>SUM(field)</code> — returns the <strong><u>total of all values</u></strong> in a numerical field.</li>
+        <li>Example: <code>SELECT COUNT(CustomerID) FROM Orders WHERE Total &gt; 50;</code></li>
+      </ul>
+      <div class="analysis"><strong>⚠ Common confusion:</strong> COUNT = how many rows. SUM = total of a field's values.</div>
+    </article>
+  </section>
+
+  <section class="panel" id="p9-selfcheck">
+    <h2>Self-check / 自检题</h2>
+    <div class="selfcheck">
+      <details><summary>What is a primary key?</summary><p>A field that uniquely identifies each record in a database table. No two records can have the same value; it cannot be null.</p></details>
+      <details><summary>What is the difference between a field and a record?</summary><p>A field is a single column (one attribute). A record is a single row (all attributes for one entity).</p></details>
+      <details><summary>Write an SQL query to find all books by author 'B Penn', showing only Title and Price.</summary><p>SELECT Title, Price FROM BookList WHERE Author = 'B Penn';</p></details>
+      <details><summary>What is the difference between COUNT and SUM?</summary><p>COUNT returns the number of records. SUM returns the total of all values in a numerical field.</p></details>
+      <details><summary>Why would CatNo be chosen as the primary key instead of Title?</summary><p>CatNo is a unique identifier — no two records share the same value. Title may not be unique (different books could have the same title).</p></details>
+    </div>
+  </section>
+</section>
+
+</main></div>
+<script>
+const views=[...document.querySelectorAll('.home,.chapter-view')];
+const subnav=document.getElementById('subnav');
+const search=document.getElementById('searchInput');
+function show(id){
+  views.forEach(v=>v.classList.toggle('active',v.id===id));
+  const active=document.getElementById(id);
+  const html=active?.dataset?.subnav || '';
+  subnav.innerHTML=html || '<a href="#" data-open="home">Choose a chapter first</a>';
+  search.value='';
+  [...document.querySelectorAll('.panel,.chapter-hero,.hero')].forEach(x=>x.style.display='');
+  location.hash=id;
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.addEventListener('click',e=>{
+  const open=e.target.closest('[data-open]');
+  if(open){e.preventDefault();show(open.dataset.open);}
+  const scroll=e.target.closest('[data-scroll]');
+  if(scroll){e.preventDefault();document.getElementById(scroll.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'});}
+});
+search.addEventListener('input',()=>{
+  const q=search.value.trim().toLowerCase();
+  const active=document.querySelector('.home.active,.chapter-view.active');
+  if(!active)return;
+  active.querySelectorAll('.panel,.chapter-hero,.hero').forEach(el=>{
+    el.style.display=(q===''||el.innerText.toLowerCase().includes(q))?'':'none';
+  });
+});
+const initial=location.hash?.replace('#','') || 'home';
+show(document.getElementById(initial)?initial:'home');
+</script>
+</body></html>
